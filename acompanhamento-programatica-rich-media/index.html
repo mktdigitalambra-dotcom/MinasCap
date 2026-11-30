@@ -147,6 +147,15 @@
   .upd-tag{ display:inline-block; margin:8px 0 2px; padding:3px 11px; border-radius:20px; font-size:10px; font-weight:600; }
   .upd-old{ background:#fff3cd; color:#8a6d00; border:1px solid #f1dfa0; }
   .upd-ok{ background:#e8f5e9; color:#2e7d32; border:1px solid #c5e1c8; }
+  .tag-bf{ display:inline-block; padding:2px 9px; border-radius:10px; font-size:10px; font-weight:700; white-space:nowrap; }
+  .tag-esq{ background:#f5a300; color:#1a1a2e; }
+  .tag-black{ background:#1a1a2e; color:#ffc400; }
+  tbody tr.row-esq td{ background:#fff4d6 !important; }
+  tbody tr.row-esq td:first-child{ box-shadow:inset 4px 0 0 #f5a300; }
+  tbody tr.row-bf td{ background:#ffe08a !important; font-weight:600; }
+  tbody tr.row-bf td:first-child{ box-shadow:inset 4px 0 0 #1a1a2e; }
+  .tag-lp{ background:#1a73e8; color:#fff; }
+  .obs-line{ font-size:10.5px; color:#666; margin:8px 2px 0; line-height:1.5; }
 </style>
 </head>
 <body>
@@ -162,7 +171,7 @@
       </div>
     </div>
     <div class="status-list">
-      <div class="badge badge-on">🟢 Display · em andamento · veiculação desde 15/09/2026 (dados até 14/11)</div>
+      <div class="badge badge-on">🟢 Display · em andamento · veiculação desde 15/09/2026 (dados até 28/11)</div>
       <div class="badge badge-off">🟡 Vídeos · mídia fechada · veiculação 09/10 a 24/10/2026</div>
       <div class="badge badge-off">🟡 Rich Media · mídia fechada · veiculação 24/09 a 07/11/2026</div>
     </div>
@@ -177,22 +186,22 @@
   <!-- ══════════════════════ TAB: PROGRAMÁTICA ══════════════════════ -->
   <div class="tabpanel active" id="panel-prog">
 
-    <div class="section-title">OVERVIEW <span class="st-period">15/09 a 14/11/2026</span></div>
+    <div class="section-title">OVERVIEW <span class="st-period">15/09 a 28/11/2026</span></div>
     <div class="content">
       <a class="btn-report" href="https://portal.publya.com/report/campaign/minas-cap/v2/e54e952e-027e-4492-aecf-35091e3e4b12" target="_blank" rel="noopener">
         <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3H4a1 1 0 00-1 1v12a1 1 0 001 1h12a1 1 0 001-1v-5"/><path d="M12 3h5v5"/><path d="M8.5 11.5L17 3"/></svg>
         Ver relatório detalhado na Publya
       </a>
       <div class="kpi-grid g5">
-        <div class="kpi accent-prog"><div class="kpi-label">Investimento</div><div class="kpi-value">R$ 20.938</div><div class="kpi-note">Publya · Display</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">Cliques</div><div class="kpi-value">31.259</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">Impressões</div><div class="kpi-value">1.970.325</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">CPM</div><div class="kpi-value">R$ 10,63</div><div class="kpi-note">Investimento / Impressões × 1.000</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">CPC</div><div class="kpi-value">R$ 0,67</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">CTR</div><div class="kpi-value">1,59%</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">Sessões</div><div class="kpi-value">16.596</div><div class="kpi-note">GA4</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">Custo por Visita</div><div class="kpi-value">R$ 1,26</div><div class="kpi-note">Investimento / Sessões</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">Taxa de Engajamento</div><div class="kpi-value">16,8%</div><div class="kpi-note">GA4</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">Investimento</div><div class="kpi-value">R$ 34.351</div><div class="kpi-note">Publya · Display</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">Cliques</div><div class="kpi-value">39.315</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">Impressões</div><div class="kpi-value">3.377.150</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">CPM</div><div class="kpi-value">R$ 10,17</div><div class="kpi-note">Investimento / Impressões × 1.000</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">CPC</div><div class="kpi-value">R$ 0,87</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">CTR</div><div class="kpi-value">1,16%</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">Sessões</div><div class="kpi-value">22.990</div><div class="kpi-note">GA4 · site + LP</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">Custo por Visita</div><div class="kpi-value">R$ 1,49</div><div class="kpi-note">Investimento / Sessões</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">Taxa de Engajamento</div><div class="kpi-value">17,0%</div><div class="kpi-note">GA4 · site + LP</div></div>
       </div>
 
     </div>
@@ -203,14 +212,14 @@
         <div class="contrato-grid">
           <div>
             <div class="contrato-item">
-              <div class="contrato-labels"><span class="l1">Investimento</span><span class="l2">R$ 23.959 / R$ 10.000</span></div>
-              <div class="bar-track"><div class="bar-fill prog" style="width:100.0%;"><span class="bar-pct">239,6%</span></div></div>
+              <div class="contrato-labels"><span class="l1">Investimento</span><span class="l2">R$ 37.371 / R$ 10.000</span></div>
+              <div class="bar-track"><div class="bar-fill prog" style="width:100.0%;"><span class="bar-pct">373,7%</span></div></div>
             </div>
           </div>
           <div>
             <div class="contrato-item">
-              <div class="contrato-labels"><span class="l1">Impressões</span><span class="l2">2.438.932 / 1.478.197</span></div>
-              <div class="bar-track"><div class="bar-fill prog" style="width:100.0%;"><span class="bar-pct">165,0%</span></div></div>
+              <div class="contrato-labels"><span class="l1">Impressões</span><span class="l2">3.845.757 / 1.478.197</span></div>
+              <div class="bar-track"><div class="bar-fill prog" style="width:100.0%;"><span class="bar-pct">260,2%</span></div></div>
             </div>
           </div>
         </div>
@@ -237,42 +246,52 @@
 <tr><td>Edição 540</td><td>04/10/2026</td><td>27/09 a 03/10</td><td class="num">R$ 1.983,59</td><td class="num">2.579</td><td class="num">253.037</td><td class="num">R$ 7,84</td><td class="num">R$ 0,77</td><td class="num">1,02%</td><td class="num">1.425</td><td class="num">R$ 1,39</td><td class="num">16,1%</td></tr>
 <tr><td>Edição 541</td><td>11/10/2026</td><td>04/10 a 10/10</td><td class="num">R$ 1.984,81</td><td class="num">2.976</td><td class="num">203.351</td><td class="num">R$ 9,76</td><td class="num">R$ 0,67</td><td class="num">1,46%</td><td class="num">1.690</td><td class="num">R$ 1,17</td><td class="num">13,9%</td></tr>
 <tr><td>Edição 542</td><td>18/10/2026</td><td>11/10 a 17/10</td><td class="num">R$ 1.993,86</td><td class="num">3.605</td><td class="num">184.546</td><td class="num">R$ 10,80</td><td class="num">R$ 0,55</td><td class="num">1,95%</td><td class="num">2.202</td><td class="num">R$ 0,91</td><td class="num">14,5%</td></tr>
-            <tr><td>Edição 543</td><td>25/10/2026</td><td>18/10 a 24/10</td><td class="num">R$ 1.988,90</td><td class="num">2.760</td><td class="num">145.906</td><td class="num">R$ 13,63</td><td class="num">R$ 0,72</td><td class="num">1,89%</td><td class="num">1.348</td><td class="num">R$ 1,48</td><td class="num">15,9%</td></tr>
-            <tr><td>Edição 544</td><td>01/11/2026</td><td>25/10 a 31/10</td><td class="num">R$ 1.998,63</td><td class="num">3.495</td><td class="num">163.674</td><td class="num">R$ 12,21</td><td class="num">R$ 0,57</td><td class="num">2,14%</td><td class="num">1.507</td><td class="num">R$ 1,33</td><td class="num">19,8%</td></tr>
-            <tr><td>Edição 545</td><td>08/11/2026</td><td>01/11 a 07/11</td><td class="num">R$ 3.006,20</td><td class="num">5.627</td><td class="num">277.376</td><td class="num">R$ 10,84</td><td class="num">R$ 0,53</td><td class="num">2,03%</td><td class="num">2.085</td><td class="num">R$ 1,44</td><td class="num">25,0%</td></tr>
-            <tr><td>Edição 546</td><td>15/11/2026</td><td>08/11 a 14/11</td><td class="num">R$ 3.004,71</td><td class="num">5.678</td><td class="num">229.164</td><td class="num">R$ 13,11</td><td class="num">R$ 0,53</td><td class="num">2,48%</td><td class="num">2.570</td><td class="num">R$ 1,17</td><td class="num">23,3%</td></tr>
+<tr><td>Edição 543</td><td>25/10/2026</td><td>18/10 a 24/10</td><td class="num">R$ 1.988,90</td><td class="num">2.760</td><td class="num">145.906</td><td class="num">R$ 13,63</td><td class="num">R$ 0,72</td><td class="num">1,89%</td><td class="num">1.348</td><td class="num">R$ 1,48</td><td class="num">15,9%</td></tr>
+<tr><td>Edição 544</td><td>01/11/2026</td><td>25/10 a 31/10</td><td class="num">R$ 1.998,63</td><td class="num">3.495</td><td class="num">163.674</td><td class="num">R$ 12,21</td><td class="num">R$ 0,57</td><td class="num">2,14%</td><td class="num">1.507</td><td class="num">R$ 1,33</td><td class="num">19,8%</td></tr>
+<tr><td>Edição 545</td><td>08/11/2026</td><td>01/11 a 07/11</td><td class="num">R$ 3.006,20</td><td class="num">5.627</td><td class="num">277.376</td><td class="num">R$ 10,84</td><td class="num">R$ 0,53</td><td class="num">2,03%</td><td class="num">2.085</td><td class="num">R$ 1,44</td><td class="num">25,0%</td></tr>
+<tr><td>Edição 546</td><td>15/11/2026</td><td>08/11 a 14/11</td><td class="num">R$ 3.004,71</td><td class="num">5.678</td><td class="num">229.164</td><td class="num">R$ 13,11</td><td class="num">R$ 0,53</td><td class="num">2,48%</td><td class="num">2.570</td><td class="num">R$ 1,17</td><td class="num">23,3%</td></tr>
+<tr class="row-esq"><td><span class="tag-bf tag-esq">Esquenta Black</span></td><td>—</td><td>09/11 a 14/11</td><td class="num">R$ 1.497,33</td><td class="num">750</td><td class="num">210.827</td><td class="num">R$ 7,10</td><td class="num">R$ 2,00</td><td class="num">0,36%</td><td class="num">767</td><td class="num">R$ 1,95</td><td class="num">21,1%</td></tr>
+<tr><td>Edição 547</td><td>22/11/2026</td><td>15/11 a 21/11</td><td class="num">R$ 3.000,86</td><td class="num">4.432</td><td class="num">203.639</td><td class="num">R$ 14,74</td><td class="num">R$ 0,68</td><td class="num">2,18%</td><td class="num">1.855</td><td class="num">R$ 1,62</td><td class="num">22,7%</td></tr>
+<tr class="row-esq"><td><span class="tag-bf tag-esq">Esquenta Black</span></td><td>—</td><td>15/11 a 21/11</td><td class="num">R$ 2.002,04</td><td class="num">1.068</td><td class="num">253.242</td><td class="num">R$ 7,91</td><td class="num">R$ 1,87</td><td class="num">0,42%</td><td class="num">723</td><td class="num">R$ 2,77</td><td class="num">20,2%</td></tr>
+<tr class="row-bf"><td><span class="tag-bf tag-black">Black Friday</span></td><td>29/11/2026</td><td>22/11 a 28/11</td><td class="num">R$ 6.912,11</td><td class="num">1.806</td><td class="num">739.117</td><td class="num">R$ 9,35</td><td class="num">R$ 3,83</td><td class="num">0,24%</td><td class="num">3.049</td><td class="num">R$ 2,27</td><td class="num">12,6%</td></tr>
           </tbody>
           <tbody>
-            <tr class="tfoot-row"><td>Total</td><td></td><td>15/09 a 14/11</td><td class="num">R$ 20.938,25</td><td class="num">31.259</td><td class="num">1.970.325</td><td class="num">R$ 10,63</td><td class="num">R$ 0,67</td><td class="num">1,59%</td><td class="num">16.596</td><td class="num">R$ 1,26</td><td class="num">16,8%</td></tr>
+            <tr class="tfoot-row"><td>Total</td><td></td><td>15/09 a 28/11</td><td class="num">R$ 34.350,59</td><td class="num">39.315</td><td class="num">3.377.150</td><td class="num">R$ 10,17</td><td class="num">R$ 0,87</td><td class="num">1,16%</td><td class="num">22.990</td><td class="num">R$ 1,49</td><td class="num">17,0%</td></tr>
           </tbody>
         </table>
+      <div class="obs-line">Linhas em destaque: <b>Esquenta Black</b> e <b>Black Friday</b> são campanhas separadas das edições (outra verba na Publya) e estão incluídas no Total. As visitas do Esquenta vêm do GA4 da <b>LP</b> (quemsomos.minascap.com); a Black Friday soma as visitas do site e da LP. As edições mostram as visitas do site.</div>
       </div>
     </div>
 
-    <div class="section-title">TRÁFEGO POR CAMPANHA <span class="st-period">15/09 a 14/11/2026</span></div>
+    <div class="section-title">TRÁFEGO POR CAMPANHA <span class="st-period">15/09 a 28/11/2026</span></div>
     <div class="content">
       <div class="table-scroll">
         <table>
           <thead><tr><th>Campanha</th><th class="num">Sessões</th><th class="num">Tx. Engajamento</th><th class="num">Pageviews</th></tr></thead>
           <tbody>
-<tr><td>institucional-a_15-09-2026</td><td class="num">4.647</td><td class="num">16,9%</td><td class="num">5.852</td></tr>
-<tr><td>ed-538-premiacao</td><td class="num">1.066</td><td class="num">7,3%</td><td class="num">1.149</td></tr>
+<tr><td>institucional-a_15-09-2026</td><td class="num">4.670</td><td class="num">17,2%</td><td class="num">5.916</td></tr>
+<tr><td>ed-538-premiacao</td><td class="num">1.067</td><td class="num">7,4%</td><td class="num">1.150</td></tr>
 <tr><td>ed-539-premiacao</td><td class="num">830</td><td class="num">6,6%</td><td class="num">922</td></tr>
-<tr><td>ed-540-premiacao</td><td class="num">604</td><td class="num">11,4%</td><td class="num">902</td></tr>
-<tr><td>ed-541-premiacao</td><td class="num">638</td><td class="num">9,2%</td><td class="num">829</td></tr>
-<tr><td>ed-542-premiacao</td><td class="num">684</td><td class="num">5,4%</td><td class="num">850</td></tr>
-<tr><td>ed-543-premiacao</td><td class="num">596</td><td class="num">7,6%</td><td class="num">768</td></tr>
+<tr><td>ed-540-premiacao</td><td class="num">612</td><td class="num">12,3%</td><td class="num">947</td></tr>
+<tr><td>ed-541-premiacao</td><td class="num">639</td><td class="num">9,4%</td><td class="num">832</td></tr>
+<tr><td>ed-542-premiacao</td><td class="num">687</td><td class="num">5,5%</td><td class="num">857</td></tr>
+<tr><td>ed-543-premiacao</td><td class="num">598</td><td class="num">7,9%</td><td class="num">778</td></tr>
 <tr><td>ed-544-premiacao</td><td class="num">395</td><td class="num">9,4%</td><td class="num">503</td></tr>
-<tr><td>ed-545-premiacao</td><td class="num">399</td><td class="num">16,0%</td><td class="num">671</td></tr>
-<tr><td>ed-546-premiacao</td><td class="num">436</td><td class="num">8,3%</td><td class="num">590</td></tr>
-<tr><td>ed-547-premiacao</td><td class="num">2</td><td class="num">100,0%</td><td class="num">2</td></tr>
-<tr><td>institucional-b-gif_14-10-2026</td><td class="num">5.970</td><td class="num">25,1%</td><td class="num">9.372</td></tr>
-<tr><td>institucional-c_11-11-2026</td><td class="num">329</td><td class="num">6,1%</td><td class="num">415</td></tr>
+<tr><td>ed-545-premiacao</td><td class="num">401</td><td class="num">16,5%</td><td class="num">682</td></tr>
+<tr><td>ed-546-premiacao</td><td class="num">439</td><td class="num">8,7%</td><td class="num">597</td></tr>
+<tr><td>ed-547-premiacao</td><td class="num">468</td><td class="num">13,9%</td><td class="num">678</td></tr>
+<tr><td>ed-549-premiacao</td><td class="num">1</td><td class="num">100,0%</td><td class="num">2</td></tr>
+<tr><td>institucional-b-gif_14-10-2026</td><td class="num">7.240</td><td class="num">25,5%</td><td class="num">11.463</td></tr>
+<tr><td>institucional-c_11-11-2026</td><td class="num">597</td><td class="num">9,5%</td><td class="num">766</td></tr>
+<tr class="row-esq"><td>ESQUENTA-BF_banners-gif_01 <span class="tag-bf tag-lp">LP</span></td><td class="num">848</td><td class="num">21,8%</td><td class="num">960</td></tr>
+<tr class="row-esq"><td>ESQUENTA-BF_banners-estaticos_01 <span class="tag-bf tag-lp">LP</span></td><td class="num">662</td><td class="num">19,8%</td><td class="num">721</td></tr>
+<tr class="row-bf"><td>ed-548-black-friday <span class="tag-bf tag-lp">LP + Site</span></td><td class="num">2.836</td><td class="num">11,3%</td><td class="num">3.511</td></tr>
           </tbody>
           <tbody>
-            <tr class="tfoot-row"><td>Total</td><td class="num">16.596</td><td class="num">16,8%</td><td class="num">22.825</td></tr>
+            <tr class="tfoot-row"><td>Total</td><td class="num">22.990</td><td class="num">17,0%</td><td class="num">31.285</td></tr>
           </tbody>
         </table>
+      <div class="obs-line">Linhas com a etiqueta <b>LP</b> vêm do GA4 da LP (quemsomos.minascap.com), de 09/11 a 28/11: o Esquenta Black (banners GIF e estáticos). A linha <b>LP + Site</b> soma a Black Friday nos dois perfis. As demais linhas vêm do GA4 do site (minascap-53b4b). A campanha <i>ed-548-black-friday</i> navegou para os dois perfis e aparece somada (<b>LP + Site</b>).</div>
       </div>
     </div>
 
@@ -297,7 +316,7 @@
           <tbody id="tbodyCitiesProg"></tbody>
         </table>
       </div>
-      <div class="upd-tag upd-ok">✓ Regiões: dados atualizados até 09/11/2026</div>
+      <div class="upd-tag upd-old">⚠ Regiões: dados atualizados até 09/11/2026 · aguardando nova planilha</div>
     </div>
 
     <div class="section-title">PEÇAS DE EXEMPLO</div>
@@ -354,6 +373,22 @@
         <div class="creative-card">
           <div class="creative-frame"><img src="assets/peca-edicao-547.png" alt="Peça Edição 547 Minas Cap" loading="lazy"></div>
           <div class="creative-caption"><span class="tag tag-prog">Edição 547</span> 728x90</div>
+        </div>
+        <div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-esquenta-black.jpg" alt="Peça Esquenta Black Minas Cap" loading="lazy"></div>
+          <div class="creative-caption"><span class="tag tag-prog">Esquenta Black</span> 728x90</div>
+        </div>
+        <div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-black-friday-premiacao.png" alt="Peça Black Friday Premiação Minas Cap" loading="lazy"></div>
+          <div class="creative-caption"><span class="tag tag-prog">Black Friday · Premiação</span> 728x90</div>
+        </div>
+        <div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-black-friday-oferta.gif" alt="Peça Black Friday Oferta animada Minas Cap" loading="lazy"></div>
+          <div class="creative-caption"><span class="tag tag-prog">Black Friday · Oferta</span> 728x90 · animado</div>
+        </div>
+        <div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-edicao-549.png" alt="Peça Edição 549 Minas Cap" loading="lazy"></div>
+          <div class="creative-caption"><span class="tag tag-prog">Edição 549</span> 728x90</div>
         </div>
       </div>
     </div>
@@ -682,22 +717,28 @@ function weeklyChart(canvasId, panelId, barColor){
   const iInv=heads.indexOf('Investimento'), iClk=heads.indexOf('Cliques'), iSes=heads.indexOf('Sessões');
   const num = s => { const v=parseFloat(s.replace('R$','').replace(/\./g,'').replace(',','.').trim()); return isNaN(v)?null:v; };
   const rows = [...table.tBodies[0].rows];
-  const labels = rows.map(r => ['Ed. '+r.cells[0].textContent.replace('Edição','').trim(), r.cells[2].textContent.trim()]);
-  const spend  = rows.map(r => num(r.cells[iInv].textContent));
-  const clicks = rows.map(r => num(r.cells[iClk].textContent));
-  const sess   = rows.map(r => num(r.cells[iSes].textContent));
+  const kind = r => r.classList.contains('row-bf') ? 'bf' : (r.classList.contains('row-esq') ? 'esq' : 'ed');
+  const endOf = r => r.cells[2].textContent.trim().split(' a ').pop();
+  const groups = [];
+  rows.forEach(r => { const e=endOf(r); let g=groups.find(x => x.end===e); if(!g){ g={end:e, rows:[], period:r.cells[2].textContent.trim()}; groups.push(g); } g.rows.push(r); });
+  const hasHL = rows.some(r => kind(r)!=='ed');
+  const short = r => { const nm=r.cells[0].textContent.trim(); const k=kind(r); return k==='esq' ? 'Esquenta' : (k==='bf' ? 'Black Friday' : (/^Edição/.test(nm) ? 'Ed. '+nm.replace('Edição','').trim() : nm)); };
+  const names = groups.map(g => g.rows.map(short)); const labels = groups.map((g,i) => names[i].length>1 ? [names[i][0], '+ '+names[i].slice(1).join(' + '), g.period] : [names[i][0], g.period]);
+  const sum = (g,i,k) => { const v=g.rows.filter(r => !k || kind(r)===k).map(r => num(r.cells[i].textContent)).filter(x => x!==null); return v.length ? v.reduce((a,b) => a+b, 0) : null; };
+  const bars = hasHL ? [ {label:'Investimento · Edição', k:'ed', color:barColor}, {label:'Investimento · Esquenta Black', k:'esq', color:'#f5a300'}, {label:'Investimento · Black Friday', k:'bf', color:'#1a1a2e'} ] : [ {label:'Investimento (R$)', k:null, color:barColor} ];
+  const barSets = bars.map(b => ({ type:'bar', label:b.label, data:groups.map(g => sum(g,iInv,b.k)), backgroundColor:b.color, borderRadius:4, maxBarThickness:46, yAxisID:'y', stack:'inv', order:2 }));
+  const clicks = groups.map(g => sum(g,iClk,null)), sess = groups.map(g => sum(g,iSes,null));
   new Chart(document.getElementById(canvasId), {
-    data:{ labels, datasets:[
-      { type:'bar',  label:'Investimento (R$)', data:spend,  backgroundColor:barColor, borderRadius:4, maxBarThickness:46, yAxisID:'y',  order:2 },
-      { type:'line', label:'Cliques',           data:clicks, borderColor:'#1a1a2e', backgroundColor:'#1a1a2e', tension:.25, pointRadius:4, yAxisID:'y1', order:1 },
-      { type:'line', label:'Sessões (GA4)',     data:sess,   borderColor:'#2e7d32', backgroundColor:'#2e7d32', tension:.25, pointRadius:4, yAxisID:'y1', order:0 }
+    data:{ labels, datasets:[ ...barSets,
+      { type:'line', label:'Cliques',       data:clicks, borderColor:'#1a1a2e', backgroundColor:'#1a1a2e', tension:.25, pointRadius:4, yAxisID:'y1', order:1 },
+      { type:'line', label:'Sessões (GA4)', data:sess,   borderColor:'#2e7d32', backgroundColor:'#2e7d32', tension:.25, pointRadius:4, yAxisID:'y1', order:0 }
     ]},
     options:{ responsive:true, maintainAspectRatio:false, interaction:{ mode:'index', intersect:false },
       plugins:{ legend:{ position:'bottom', labels:{ boxWidth:10, font:{size:10} } }, datalabels:{ display:false },
-        tooltip:{ filter:(c)=> c.parsed.y!==null && !isNaN(c.parsed.y), callbacks:{ title:(items)=>{ const l=items[0].chart.data.labels[items[0].dataIndex]; return Array.isArray(l)?l.join(' · '):String(l); }, label:(c)=>{ const v=c.parsed.y; const bar=(c.dataset.type==='bar'); return ' '+c.dataset.label+': '+(bar?'R$ '+v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}):v.toLocaleString('pt-BR')); } } } },
-      scales:{ x:{ grid:{display:false}, ticks:baseTicks() },
-        y:{ position:'left', grid:baseGrid(), ticks:{...baseTicks(), callback:(v)=>'R$'+v.toLocaleString('pt-BR')}, beginAtZero:true },
-        y1:{ position:'right', grid:{display:false}, ticks:baseTicks(), beginAtZero:true } } }
+        tooltip:{ filter:(c)=> c.parsed.y!==null && !isNaN(c.parsed.y), callbacks:{ title:(items)=>{ const i=items[0].dataIndex; return names[i].join(' + ')+' · '+groups[i].period; }, label:(c)=>{ const v=c.parsed.y; const bar=(c.dataset.type==='bar'); return ' '+c.dataset.label+': '+(bar?'R$ '+v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}):v.toLocaleString('pt-BR')); }, footer:(items)=>{ const b=items.filter(i => i.dataset.type==='bar'); if(b.length<2) return ''; const t=b.reduce((s,i) => s+i.parsed.y, 0); return 'Total da semana: R$ '+t.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}); } } } },
+      scales:{ x:{ stacked:true, grid:{display:false}, ticks:{...baseTicks(), maxRotation:0, minRotation:0, autoSkip:false} },
+        y:{ stacked:true, position:'left', grid:baseGrid(), ticks:{...baseTicks(), callback:(v)=>'R$'+v.toLocaleString('pt-BR')}, beginAtZero:true },
+        y1:{ stacked:false, position:'right', grid:{display:false}, ticks:baseTicks(), beginAtZero:true } } }
   });
 }
 weeklyChart('chartProgCombo','panel-prog','#e30613');
