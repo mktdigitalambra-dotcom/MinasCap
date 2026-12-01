@@ -31,7 +31,7 @@
     padding-block:32px 40px}
   .hero::before{content:"";position:absolute;inset:auto -10% -60% auto;width:620px;height:620px;border-radius:50%;
     background:radial-gradient(circle,rgba(255,255,255,.10),rgba(255,255,255,0) 60%)}
-  .hero-grid{position:relative;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center}
+  .hero-grid{position:relative;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
   .logo{width:112px;height:auto;background:#fff;border-radius:26px;padding:10px 12px;box-shadow:0 14px 30px rgba(60,0,0,.28)}
   .kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#ffe6a6}
   .kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 4px rgba(255,180,0,.25)}
@@ -48,9 +48,66 @@
   .cta .go{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--red);color:#fff;font-size:16px;transition:transform .2s}
   .cta:hover .go{transform:translateX(3px)}
 
+  .scope{margin-top:14px;max-width:62ch;font-size:13px;line-height:1.5;color:#ffe6e3;background:rgba(0,0,0,.16);border-left:3px solid var(--amber);border-radius:0 10px 10px 0;padding:10px 14px}
+  .scope b{color:#fff;font-weight:600}
+  .note-s{font-size:12px;color:var(--ink-2)}
+  .funnel{display:grid;gap:8px;margin-top:4px}
+  .fn{display:grid;grid-template-columns:150px 1fr 56px;align-items:center;gap:10px;font-size:12px;color:var(--ink-2)}
+  .fn .tr{height:12px;border-radius:99px;background:#f1eaea;overflow:hidden}
+  .fn .fl{height:100%;border-radius:99px;width:var(--w);animation:grow 1.1s cubic-bezier(.2,.8,.2,1) .2s both}
+  .fn .fl.old{background:#cdbfc0}.fn .fl.now{background:var(--red)}
+  .fn .v{font-family:var(--display);font-weight:700;color:var(--ink);text-align:right;font-variant-numeric:tabular-nums}
+  .sub b{color:var(--red);font-family:var(--display)}
+  .big small{font-family:var(--body);font-size:14px;font-weight:600;color:var(--ink-2);letter-spacing:0;margin-left:4px}
+  .leads{margin-top:0;margin-bottom:56px}
+  .tile.lead-total{background:linear-gradient(160deg,var(--red),var(--red-deep));color:#fff;padding:26px}
+  .tile.lead-total .label{color:#ffd9d6}.tile.lead-total .big{color:#fff}.tile.lead-total .big small{color:#ffd9d6}
+  .tile.lead-total .sub{color:#ffe1de}
+  .lt-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:6px}
+  .st{background:var(--tint);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+  .st span{font-size:12px;color:var(--ink-2)}
+  .st b{font-family:var(--display);font-size:20px;color:var(--ink);font-variant-numeric:tabular-nums}
+  .st em{font-style:normal;font-size:12px;font-weight:600;color:var(--ink-2)}
+  .st.hi{background:var(--red)}.st.hi span,.st.hi em{color:#ffe1de}.st.hi b{color:#fff}
+  .tile.lead-total .st{background:rgba(255,255,255,.12)}.tile.lead-total .st span,.tile.lead-total .st em{color:#ffe1de}.tile.lead-total .st b{color:#fff}
+  .tile.lead-total .st.hi{background:#fff}.tile.lead-total .st.hi span,.tile.lead-total .st.hi em{color:var(--ink-2)}.tile.lead-total .st.hi b{color:var(--red)}
+  .lead-tree{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+  .lead-tree::before{content:"";position:absolute;top:-28px;left:25%;right:25%;height:16px;border:2px solid var(--line);border-bottom:0;border-radius:12px 12px 0 0}
+  .node-tag{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-family:var(--display);font-weight:600;font-size:15px}
+  .node-tag i{font-style:normal;font-family:var(--body);font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--red);background:var(--tint);border-radius:999px;padding:3px 9px}
+  .bases{margin-top:6px;border-top:1px solid var(--line);padding-top:12px;display:grid;gap:8px}
+  .bases-h{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+  .base-row{display:grid;grid-template-columns:1.4fr .8fr 1.2fr 1.4fr;gap:8px;align-items:center;font-size:13px;color:var(--ink-2);background:#faf7f6;border-radius:10px;padding:9px 12px}
+  .base-row .bn{font-weight:600;color:var(--ink)}
+  .base-row b{font-family:var(--display);color:var(--red)}
+  @media (max-width:760px){.lead-tree{grid-template-columns:1fr}.lead-tree::before{display:none}.base-row{grid-template-columns:1fr 1fr}}
+  .esq-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .esq-row div{background:#faf7f6;border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+  .esq-row span{font-size:12px;color:var(--ink-2)}
+  .esq-row b{font-family:var(--display);font-size:20px;color:var(--ink)}
+  .esq-row em{font-style:normal;font-size:12px;font-weight:600;color:var(--red)}
+  .phase{display:flex;align-items:baseline;gap:12px;margin:8px 0 18px;padding-bottom:10px;border-bottom:2px solid var(--red)}
+  .phase span{font-family:var(--display);font-weight:800;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+  .phase small{font-size:13px;color:var(--ink-2)}
+  .esq-tile{margin-top:16px}
+  .baselist{font-size:13px;color:var(--ink-2)}
+  .baselist span{font-weight:600;color:var(--ink)}
+  .baselist ul{margin:4px 0 0 18px;display:grid;gap:2px}
+  .lead-node.has-img{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:18px;align-items:start}
+  .node-body{display:flex;flex-direction:column;gap:12px;min-width:0}
+  .banner-img{width:150px;max-width:100%;height:auto;border-radius:12px;border:1px solid var(--line);box-shadow:0 6px 16px rgba(80,20,20,.12)}
+  .cta-end{margin-top:44px;display:flex;justify-content:center}
+  .cta-end .cta{min-width:320px;max-width:100%}
+  @media (max-width:560px){.lead-node.has-img{grid-template-columns:1fr}.banner-img{width:180px;justify-self:center}.cta-end .cta{min-width:0;width:100%}}
   /* BENTO */
   main{position:relative;padding-top:40px;padding-bottom:48px}
   .bento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .t-wide{grid-column:1/-1}
+  .halves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+  .half{display:flex;flex-direction:column;gap:12px;min-width:0;padding-right:28px}
+  .half+.half{padding-right:0;padding-left:28px;border-left:1px solid var(--line)}
+  .h-label{font-family:var(--display);font-weight:600;font-size:15px;color:var(--ink)}
   .tile{background:var(--paper);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:12px;min-width:0;
     box-shadow:0 1px 0 var(--line),0 12px 28px rgba(80,20,20,.06);animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
   .tile:nth-child(2){animation-delay:.06s}.tile:nth-child(3){animation-delay:.12s}.tile:nth-child(4){animation-delay:.18s}.tile:nth-child(5){animation-delay:.24s}.tile:nth-child(6){animation-delay:.3s}
@@ -70,7 +127,7 @@
   @keyframes pop{from{transform:scale(.7)}to{transform:none}}
   .delta.good{background:var(--good-bg);color:var(--good)}
   .delta.bad{background:var(--bad-bg);color:var(--bad)}
-  .bar{display:grid;grid-template-columns:72px 1fr auto;align-items:center;gap:10px;font-size:12px;color:var(--ink-2)}
+  .bar{display:grid;grid-template-columns:96px 1fr auto;align-items:center;gap:10px;font-size:12px;color:var(--ink-2)}
   .bar .tr{height:10px;border-radius:99px;background:#f1eaea;overflow:hidden}
   .bar .fl{height:100%;border-radius:99px;width:var(--w);animation:grow 1.1s cubic-bezier(.2,.8,.2,1) .2s both}
   .bar .fl.old{background:#cdbfc0}
@@ -90,10 +147,10 @@
   /* composição */
   .donut-wrap{display:grid;grid-template-columns:160px 1fr;gap:22px;align-items:center}
   .donut{width:160px;height:160px;border-radius:50%;position:relative;
-    background:conic-gradient(var(--red) 0 82.2%,var(--amber) 82.2% 94.6%,#f6a4a1 94.6% 100%);animation:spin 1.2s cubic-bezier(.2,.8,.2,1) both}
+    background:conic-gradient(var(--red) 0 85.7%,var(--amber) 85.7% 93.6%,#f6a4a1 93.6% 100%);animation:spin 1.2s cubic-bezier(.2,.8,.2,1) both}
   @keyframes spin{from{transform:rotate(-90deg) scale(.9)}to{transform:none}}
   .donut::after{content:"";position:absolute;inset:26px;border-radius:50%;background:var(--paper)}
-  .donut span{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-align:center;font-size:12px;color:var(--ink-2);line-height:1.2}
+  .donut span{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-align:center;font-size:11px;color:var(--ink-2);line-height:1.2;padding:0 36px}
   .donut span b{font-family:var(--display);font-size:22px;line-height:1;color:var(--ink)}
   .legend{display:grid;gap:12px}
   .lg{display:grid;grid-template-columns:12px 1fr auto;gap:10px;align-items:baseline}
@@ -121,7 +178,7 @@
   .pr b{color:var(--ink);font-family:var(--display)}
 
   /* leituras */
-  .reads{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .reads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
   .read{background:var(--paper);border-radius:var(--r);padding:22px;box-shadow:0 1px 0 var(--line),0 12px 28px rgba(80,20,20,.06)}
   .read .num{font-size:30px;font-weight:800;color:var(--red);letter-spacing:-.02em}
   .read h3{font-size:16px;margin:6px 0}
@@ -147,6 +204,9 @@
     .logo{width:88px}
     .ctas{grid-template-columns:1fr;min-width:0}
     .bento{grid-template-columns:1fr}
+    .halves{grid-template-columns:1fr;gap:20px}
+    .half,.half+.half{padding:0;border-left:0}
+    .half+.half{border-top:1px solid var(--line);padding-top:20px}
     .donut-wrap{grid-template-columns:1fr;justify-items:center}
     .legend{width:100%}
     .kpis{grid-template-columns:1fr}
@@ -167,82 +227,122 @@
         <span class="period">Black <b>ed. 548 · título a R$5</b></span>
         <span class="period">Power BI · dados até <b>29/11</b></span>
       </div>
+      <p class="scope">Vendas POS não foram contabilizadas pra não enviesar a análise de comportamento dos clientes que compram on-line, além da negativação das bases na estratégia.</p>
     </div>
-    <nav class="ctas" aria-label="Detalhes">
-      <a class="cta" href="midia.html"><span><b>Mídia</b><small>Investimento, sessões e vendas</small></span><span class="go" aria-hidden="true">→</span></a>
-      <a class="cta" href="crm.html"><span><b>CRM</b><small>E-mail, web push e jornadas</small></span><span class="go" aria-hidden="true">→</span></a>
-    </nav>
   </div>
 </header>
 
 <main class="wrap">
 
+  <div class="phase"><span>Esquenta</span><small>06 a 21/11</small></div>
+  <section class="leads">
+    <div class="sec-head">
+      <h2>Leads do Esquenta</h2>
+      <p>Quem deixou o cadastro nas ações de Esquenta e depois comprou pela loja virtual. Percentuais sobre os leads com cadastro no ERP, os únicos que dá para acompanhar até a compra.</p>
+    </div>
+    <article class="tile lead-total">
+      <div class="lt-head">
+        <div><div class="label">Total de leads do Esquenta</div><div class="big"><span data-count="1203">1.203</span> <small>leads</small></div></div>
+        <p class="sub">Somando as duas ações, sem contar duas vezes quem está nas duas listas (17 pessoas).</p>
+      </div>
+      <div class="stats"><div class="st"><span>Com cadastro no ERP</span><b>744</b><em>62% dos leads</em></div><div class="st hi"><span>Compraram</span><b>462</b><em>62% dos rastreáveis</em></div><div class="st"><span>No Esquenta</span><b>321</b></div><div class="st"><span>Na Black</span><b>320</b></div><div class="st"><span>Nos dois</span><b>179</b></div></div>
+    </article>
+    <div class="lead-tree">
+      <article class="tile lead-node has-img">
+        <div class="node-body">
+        <div class="node-tag">Local · Banner no site <i>CRM</i></div>
+        <div class="big"><span data-count="322">322</span> <small>leads</small></div>
+        <div class="baselist"><span>Base utilizada:</span><ul><li>Visitantes do site sem cadastro, que se cadastraram pelo banner</li></ul></div>
+        <div class="stats"><div class="st"><span>Com cadastro no ERP</span><b>204</b></div><div class="st hi"><span>Compraram</span><b>167</b><em>82%</em></div><div class="st"><span>No Esquenta</span><b>154</b></div><div class="st"><span>Na Black</span><b>96</b></div></div>
+      </div>
+        <img class="banner-img" alt="Banner de cadastro da Black no site" src="data:image/jpeg;base64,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">
+      </article>
+      <article class="tile lead-node">
+        <div class="node-tag">Local · LP de aquecimento <i>Mídia + CRM</i></div>
+        <div class="big"><span data-count="898">898</span> <small>leads</small></div>
+        <div class="baselist"><span>Bases utilizadas:</span><ul><li>Cadastro sem compra</li><li>Cadastrados sem compra 2026</li></ul></div>
+        <div class="stats"><div class="st"><span>Com cadastro no ERP</span><b>545</b></div><div class="st hi"><span>Compraram</span><b>297</b><em>54%</em></div><div class="st"><span>No Esquenta</span><b>168</b></div><div class="st"><span>Na Black</span><b>225</b></div></div>
+      </article>
+    </div>
+    <article class="tile esq-tile">
+      <div class="label">Novos cadastros nos dias de Esquenta (06 a 21/11)</div>
+      <p class="sub">Todos os cadastros novos do site no período, não só os leads das ações acima.</p>
+      <div class="esq-row">
+        <div><span>Novos cadastros</span><b>2.464</b></div>
+        <div><span>Compraram pela loja virtual no Esquenta</span><b>993</b><em>40% dos novos cadastros</em></div>
+      </div>
+    </article>
+  </section>
+
+
+  <div class="phase"><span>Black Friday</span><small>22 a 29/11 · ed. 548</small></div>
   <div class="bento">
 
-    <article class="tile t-cad">
-      <div class="label">Novos cadastros no período</div>
-      <div class="big" data-count="8372">8.372</div>
-      <div class="chips"><span class="chip">Esquenta <b>2.464</b></span><span class="chip">Black <b>5.908</b></span></div>
+    <article class="tile">
+      <div class="label">Novos cadastros</div>
+      <div class="big" data-count="5878">5.878</div>
+      <p class="sub">Cadastros feitos na semana da Black (22 a 28/11, sem o dia do sorteio). Desses, <b>2.587</b> compraram pela loja virtual na própria Black (44%).</p>
       <div class="cmp">
-        <div class="cmp-top"><span>Cadastros em 2026</span><span class="delta good">▲ +17,8%</span></div>
-        <div class="bar"><span>12/10</span><div class="tr"><div class="fl old" style="--w:84.9%"></div></div><span class="v">58.350</span></div>
-        <div class="bar"><span>Fim da Black</span><div class="tr"><div class="fl now" style="--w:100%"></div></div><span class="v">68.730</span></div>
+        <div class="cmp-top"><span>Cadastros por semana</span><span class="delta good">5,6× a média</span></div>
+        <div class="bar"><span>Semana normal</span><div class="tr"><div class="fl old" style="--w:17.8%"></div></div><span class="v">1.046</span></div>
+        <div class="bar"><span>Black</span><div class="tr"><div class="fl now" style="--w:100%"></div></div><span class="v">5.878</span></div>
       </div>
     </article>
 
-    <article class="tile t-rea">
-      <div class="label">Reativados na Black</div>
-      <div class="big" data-count="12864">12.864</div>
-      <p class="sub">Cadastro antigo, sem compra em 2026 até a Black.</p>
+    <article class="tile">
+      <div class="label">Reativados</div>
+      <div class="big" data-count="6707">6.707</div>
+      <div class="baselist"><span>Base:</span><ul><li>Compraram em 2024 ou 2025</li><li>Sem nenhuma compra em 2026 até a Black</li><li>Voltaram a comprar na Black, pela loja virtual</li></ul></div>
       <div class="cmp">
-        <div class="cmp-top"><span>Base sem compra em 2026</span><span class="delta good">▼ −3,0%</span></div>
-        <div class="bar"><span>12/10</span><div class="tr"><div class="fl old" style="--w:100%"></div></div><span class="v">796.608</span></div>
-        <div class="bar"><span>Fim da Black</span><div class="tr"><div class="fl now" style="--w:97%"></div></div><span class="v">772.998</span></div>
+        <div class="cmp-top"><span>Reativados por semana</span><span class="delta good">4,3× a média</span></div>
+        <div class="bar"><span>Semana normal</span><div class="tr"><div class="fl old" style="--w:23.4%"></div></div><span class="v">1.571</span></div>
+        <div class="bar"><span>Black</span><div class="tr"><div class="fl now" style="--w:100%"></div></div><span class="v">6.707</span></div>
       </div>
     </article>
 
-    <article class="tile t-pri">
-      <div class="label">Cadastros 2026 com 1ª compra</div>
-      <div class="big" data-count="5669">5.669</div>
-      <p class="sub">Cadastro em 2026, sem compra até a Black.</p>
+    <article class="tile">
+      <div class="label">Cadastros 2026 que compraram</div>
+      <div class="big" data-count="190">190</div>
+      <div class="baselist"><span>Base:</span><ul><li>Cadastro feito em 2026, antes da Black</li><li>Nenhuma compra até a Black</li><li>Primeira compra na Black, pela loja virtual</li></ul></div>
       <div class="cmp">
-        <div class="cmp-top"><span>Base cadastros 2026 sem compra</span><span class="delta bad">▲ +6,0%</span></div>
-        <div class="bar"><span>12/10</span><div class="tr"><div class="fl old" style="--w:94.4%"></div></div><span class="v">12.129</span></div>
-        <div class="bar"><span>Fim da Black</span><div class="tr"><div class="fl now" style="--w:100%"></div></div><span class="v">12.852</span></div>
+        <div class="cmp-top"><span>Primeiras compras dessa base por semana</span><span class="delta good">4,1× a média</span></div>
+        <div class="bar"><span>Semana normal</span><div class="tr"><div class="fl old" style="--w:24.5%"></div></div><span class="v">47</span></div>
+        <div class="bar"><span>Black</span><div class="tr"><div class="fl now" style="--w:100%"></div></div><span class="v">190</span></div>
       </div>
     </article>
 
-    <article class="tile t-comp">
-      <div class="label">Compradores 2026</div>
-      <div class="big" data-count="376437">376.437</div>
-      <p class="sub">Clientes com pelo menos uma compra no ano, até o fim da Black. 18,5 mil fizeram na Black a primeira compra do ano.</p>
-      <div class="cmp">
-        <div class="cmp-top"><span>Farol 12/10 → fim da Black</span><span class="delta good">▲ +9,0%</span></div>
-        <div class="bar"><span>12/10</span><div class="tr"><div class="fl old" style="--w:91.7%"></div></div><span class="v">345.238</span></div>
-        <div class="bar"><span>Fim da Black</span><div class="tr"><div class="fl now" style="--w:100%"></div></div><span class="v">376.437</span></div>
-      </div>
-    </article>
-
-    <article class="tile t-r10">
+    <article class="tile">
       <div class="label">Voltaram da edição de R$10</div>
-      <div class="big" data-count="3288">3.288</div>
-      <p class="sub">Compravam nas edições de R$10 e pararam depois da virada para R$15 (05/04). 7,5% dessa base voltou na Black.</p>
+      <div class="big" data-count="2668">2.668</div>
+      <div class="baselist"><span>Base:</span><ul><li>Compraram pelo menos 1 vez numa edição de R$10 (ed. 501 a 513)</li><li>Não compraram nenhuma edição depois da virada (ed. 514 a 547, de R$15 e R$20)</li><li>Compraram na Black (ed. 548), pela loja virtual</li></ul></div>
       <div class="cmp">
-        <div class="cmp-top"><span>Base que parou após a virada</span><span class="delta good">▼ −13,3%</span></div>
-        <div class="bar"><span>12/10</span><div class="tr"><div class="fl old" style="--w:100%"></div></div><span class="v">46.987</span></div>
-        <div class="bar"><span>Fim da Black</span><div class="tr"><div class="fl now" style="--w:86.7%"></div></div><span class="v">40.715</span></div>
+        <div class="cmp-top"><span>Retornos dessa base por semana</span><span class="delta good">6,8× a média de nov.</span></div>
+        <div class="bar"><span>Média nov.</span><div class="tr"><div class="fl old" style="--w:14.8%"></div></div><span class="v">395</span></div>
+        <div class="bar"><span>Black</span><div class="tr"><div class="fl now" style="--w:100%"></div></div><span class="v">2.668</span></div>
       </div>
     </article>
 
-    <article class="tile t-lv">
-      <div class="label">Compraram pela loja virtual</div>
-      <div class="big" data-count="85051">85.051</div>
-      <p class="sub">Compradores da Black que compraram pelo site ou app.</p>
+    <article class="tile">
+      <div class="label">Compradores 2026</div>
+      <div class="big" data-count="286440">286.440</div>
+      <p class="sub">Clientes com pelo menos uma compra pela loja virtual em 2026, até o fim da Black. Na semana da Black, <b>12.196</b> entraram nessa base (+4,4%).</p><div class="baselist"><span>Quem entrou:</span><ul><li>Reativados (6.707)</li><li>Novos clientes, sem compra registrada desde 2024 (5.489)</li></ul></div>
       <div class="cmp">
-        <div class="cmp-top"><span>% dos compradores da edição</span><span class="delta good">▲ +2,4 p.p.</span></div>
-        <div class="bar"><span>Black 2025</span><div class="tr"><div class="fl old" style="--w:79.2%"></div></div><span class="v">79,2%</span></div>
-        <div class="bar"><span>Black 2026</span><div class="tr"><div class="fl now" style="--w:81.6%"></div></div><span class="v">81,6%</span></div>
+        <div class="cmp-top"><span>Entradas na base por semana</span><span class="delta good">4,9× a média</span></div>
+        <div class="bar"><span>Semana normal</span><div class="tr"><div class="fl old" style="--w:20.5%"></div></div><span class="v">2.495</span></div>
+        <div class="bar"><span>Black</span><div class="tr"><div class="fl now" style="--w:100%"></div></div><span class="v">12.196</span></div>
       </div>
+    </article>
+
+    <article class="tile">
+      <div class="label">Compradores únicos na loja virtual</div>
+      <div class="big" data-count="85051">85.051</div>
+      <p class="sub">Pessoas que compraram pelo menos um título da ed. 548 pelo site ou app (não é número de vendas).</p>
+      <div class="cmp">
+        <div class="cmp-top"><span>Compradores únicos por semana</span><span class="delta good">2,0× a média</span></div>
+        <div class="bar"><span>Semana normal</span><div class="tr"><div class="fl old" style="--w:48.9%"></div></div><span class="v">41.564</span></div>
+        <div class="bar"><span>Black</span><div class="tr"><div class="fl now" style="--w:100%"></div></div><span class="v">85.051</span></div>
+      </div>
+      <p class="note-s">A loja virtual ficou com uma fatia maior dos compradores da Black. Em 2026, dos 104.225 compradores da edição (somando todos os canais), 85.051 compraram pelo site ou app: 81,6%. Na Black 2025 eram 79,2%.</p>
     </article>
 
   </div>
@@ -250,41 +350,41 @@
   <section>
     <div class="sec-head">
       <h2>Quem comprou e quanto levou</h2>
-      <p>Compradores da ed. 548 pela relação com a Minas Cap em 2026, e títulos por comprador contra a Black 2025 (ed. 496), também a R$5.</p>
+      <p>Compradores únicos da loja virtual na ed. 548, pela relação com a Minas Cap, e títulos por comprador contra a Black 2025 (ed. 496), também a R$5.</p>
     </div>
     <div class="two">
       <div class="panel">
         <div class="donut-wrap">
-          <div class="donut" role="img" aria-label="82,2% já compravam, 12,4% reativados, 5,4% primeira compra"><span><b>104 mil</b>compradores</span></div>
+          <div class="donut" role="img" aria-label="85,7% já compravam em 2026, 7,9% reativados, 6,5% novos clientes"><span><b>85 mil</b>compradores únicos</span></div>
           <div class="legend">
-            <div class="lg"><i style="background:var(--red)"></i><div><b>85.608</b><br><span>Já compravam em 2026</span></div><em>82,2%</em></div>
-            <div class="lg"><i style="background:var(--amber)"></i><div><b>12.864</b><br><span>Reativados</span></div><em>12,4%</em></div>
-            <div class="lg"><i style="background:#f6a4a1"></i><div><b>5.669</b><br><span>Cadastro 2026, 1ª compra</span></div><em>5,4%</em></div>
+            <div class="lg"><i style="background:var(--red)"></i><div><b>72.855</b><br><span>Já compravam em 2026</span></div><em>85,7%</em></div>
+            <div class="lg"><i style="background:var(--amber)"></i><div><b>6.707</b><br><span>Reativados (compraram em 2024 ou 2025)</span></div><em>7,9%</em></div>
+            <div class="lg"><i style="background:#f6a4a1"></i><div><b>5.489</b><br><span>Novos clientes</span></div><em>6,5%</em></div>
           </div>
         </div>
       </div>
       <div class="panel">
         <div class="kpis">
-          <div class="kpi"><span>Títulos por comprador</span><div class="num">2,98</div><small>2025: <b>2,86</b></small></div>
-          <div class="kpi"><span>Levaram 3 ou mais</span><div class="num">42,0%</div><small>2025: <b>37,1%</b></small></div>
-          <div class="kpi"><span>Levaram só 1</span><div class="num">27,7%</div><small>2025: <b>28,5%</b></small></div>
+          <div class="kpi"><span>Títulos por comprador</span><div class="num">3,00</div><small>Black 2025: <b>2,90</b> · semana normal: <b>1,18</b></small></div>
+          <div class="kpi"><span>Levaram 3 ou mais</span><div class="num">44,3%</div><small>Black 2025: <b>39,7%</b></small></div>
+          <div class="kpi"><span>Levaram só 1</span><div class="num">26,4%</div><small>Black 2025: <b>26,6%</b></small></div>
         </div>
         <div class="key"><span><i style="background:#cdbfc0"></i>Black 2025</span><span><i style="background:var(--red)"></i>Black 2026</span></div>
         <div class="tg"><span class="fx">1 título</span><div class="pair">
-          <div class="pr"><div class="tr"><div class="fl y25" style="--w:82.6%"></div></div><span>28,5%</span></div>
-          <div class="pr"><div class="tr"><div class="fl y26" style="--w:80.3%"></div></div><b>27,7%</b></div></div></div>
+          <div class="pr"><div class="tr"><div class="fl y25" style="--w:75.4%"></div></div><span>26,6%</span></div>
+          <div class="pr"><div class="tr"><div class="fl y26" style="--w:74.8%"></div></div><b>26,4%</b></div></div></div>
         <div class="tg"><span class="fx">2 títulos</span><div class="pair">
-          <div class="pr"><div class="tr"><div class="fl y25" style="--w:100%"></div></div><span>34,5%</span></div>
-          <div class="pr"><div class="tr"><div class="fl y26" style="--w:87.5%"></div></div><b>30,2%</b></div></div></div>
+          <div class="pr"><div class="tr"><div class="fl y25" style="--w:95.8%"></div></div><span>33,8%</span></div>
+          <div class="pr"><div class="tr"><div class="fl y26" style="--w:83.3%"></div></div><b>29,4%</b></div></div></div>
         <div class="tg"><span class="fx">3 a 5</span><div class="pair">
-          <div class="pr"><div class="tr"><div class="fl y25" style="--w:84.6%"></div></div><span>29,2%</span></div>
-          <div class="pr"><div class="tr"><div class="fl y26" style="--w:97.4%"></div></div><b>33,6%</b></div></div></div>
+          <div class="pr"><div class="tr"><div class="fl y25" style="--w:88.4%"></div></div><span>31,2%</span></div>
+          <div class="pr"><div class="tr"><div class="fl y26" style="--w:100%"></div></div><b>35,3%</b></div></div></div>
         <div class="tg"><span class="fx">6 a 10</span><div class="pair">
-          <div class="pr"><div class="tr"><div class="fl y25" style="--w:19.4%"></div></div><span>6,7%</span></div>
-          <div class="pr"><div class="tr"><div class="fl y26" style="--w:20.9%"></div></div><b>7,2%</b></div></div></div>
+          <div class="pr"><div class="tr"><div class="fl y25" style="--w:20.4%"></div></div><span>7,2%</span></div>
+          <div class="pr"><div class="tr"><div class="fl y26" style="--w:21.8%"></div></div><b>7,7%</b></div></div></div>
         <div class="tg"><span class="fx">11 ou +</span><div class="pair">
-          <div class="pr"><div class="tr"><div class="fl y25" style="--w:3.5%"></div></div><span>1,2%</span></div>
-          <div class="pr"><div class="tr"><div class="fl y26" style="--w:3.8%"></div></div><b>1,3%</b></div></div></div>
+          <div class="pr"><div class="tr"><div class="fl y25" style="--w:3.4%"></div></div><span>1,2%</span></div>
+          <div class="pr"><div class="tr"><div class="fl y26" style="--w:3.7%"></div></div><b>1,3%</b></div></div></div>
       </div>
     </div>
   </section>
@@ -292,20 +392,28 @@
   <section>
     <div class="sec-head"><h2>Leituras</h2></div>
     <div class="reads">
-      <div class="read"><div class="num">18,5 mil</div><h3>A Black trouxe gente de volta</h3><p>Fizeram na ed. 548 a primeira compra do ano: 12,9 mil reativados e 5,7 mil cadastros de 2026.</p></div>
-      <div class="read"><div class="num">214</div><h3>A base parada quase não converteu</h3><p>Dos 12.129 cadastros 2026 sem compra em 12/10, só 214 compraram na Black (1,8%). A jornada Cadastrados sem compra não roda desde 17/10.</p></div>
-      <div class="read"><div class="num">42%</div><h3>Quem comprou levou mais</h3><p>Levaram 3 títulos ou mais, contra 37% na Black 2025. A média subiu de 2,86 para 2,98.</p></div>
+      <div class="read"><div class="num">4,9×</div><h3>A Black trouxe gente nova para a base</h3><p>12,2 mil pessoas fizeram a primeira compra do ano pela loja virtual na semana da Black. Numa semana normal são 2,5 mil. Desses 12,2 mil, 6,7 mil já tinham comprado em 2024 ou 2025 e não tinham voltado em 2026, e 5,5 mil compraram pela primeira vez.</p></div>
+      <div class="read"><div class="num">R$ 1,28 mi</div><h3>Mesmo a R$5, a receita foi 1,5× uma semana normal</h3><p>A loja virtual vendeu 255 mil títulos na Black, 5,2× a média semanal de 49 mil. A receita online ficou em R$ 1,28 milhão, contra R$ 847 mil numa semana normal, com título de R$15 a R$25.</p></div>
+      <div class="read"><div class="num">3 títulos</div><h3>Com o preço baixo, cada pessoa levou mais</h3><p>Numa semana normal, cada comprador leva em média 1,2 título. Na Black foram 3,0. E 44 de cada 100 compradores levaram 3 títulos ou mais (na Black 2025 eram 40 de cada 100).</p></div>
+      <div class="read"><div class="num">12,2 mil</div><h3>O próximo passo é fazer essa turma voltar</h3><p>Reativados e novos clientes entraram com o título a R$5. O teste do resultado da Black é quantos deles compram de novo a preço cheio. O primeiro termômetro é a ed. 549, com sorteio em 06/12.</p></div>
     </div>
   </section>
+
+  <div class="cta-end">
+    <a class="cta" href="https://mktdigitalambra-dotcom.github.io/MinasCap/resultados-black-friday-2026/"><span><b>Detalhamento Mídia e CRM</b><small>Investimento, canais, e-mail, web push e jornadas</small></span><span class="go" aria-hidden="true">→</span></a>
+  </div>
 
   <details class="method">
     <summary>Como foi medido</summary>
     <ul>
-      <li><b>Black Friday</b> = compras da ed. 548, inclusive no domingo 29/11 até o fechamento à 1h. <b>Sem compra em 2026</b> = nenhuma compra de outra edição entre 01/01 e o fim da Black.</li>
-      <li><b>Novos cadastros</b> pela data de cadastro no ERP. Esquenta: 06/11 a 21/11. Black: 22/11 até 29/11 à 1h.</li>
-      <li><b>Farol de 12/10</b> mantido como publicado. Recalculado com os mesmos critérios: 57.886 cadastros 2026, 342.770 compradores 2026 e 46.890 na base de R$10 (diferenças abaixo de 1%).</li>
-      <li><b>Base sem compra em 2026</b> no fim da Black = farol de 12/10 menos os 23.610 clientes de cadastro antigo que fizeram a primeira compra de 2026 entre 13/10 e o fim da Black.</li>
-      <li><b>Base de R$10</b> = compraram em edição de R$10 de 2026 (ed. 501 a 513) e não compraram de novo a partir da ed. 514 (05/04). <b>Loja virtual</b> = site e app juntos.</li>
+      <li><b>Só loja virtual:</b> site e app juntos (o ERP não separa os dois). Compras em POS ficam de fora, para não enviesar a análise de comportamento de quem compra on-line e por causa da negativação das bases na estratégia. Os cadastros contam todas as origens, porque o cadastro não tem canal confiável no ERP. Na Black, os cadastros vão de 22 a 28/11: o dia 29 é o do sorteio e fica de fora.</li>
+      <li>Cada número da Black é comparado com uma <b>semana normal</b> = média das 30 semanas de 05/04 a 31/10 (ed. 515 a 544), incluindo as edições especiais de Dia das Mães e Dia dos Pais. <b>Black</b> = semana de 22 a 29/11 (ed. 548). Esquenta = 06/11 a 21/11.</li>
+      <li><b>Reativados</b> = tinham compra em 2024 ou 2025 (início do histórico no Power BI) e fizeram na semana a primeira compra de 2026, pela loja virtual.</li>
+      <li><b>Cadastros 2026 que compraram</b> = cadastro feito em 2026 antes da semana, sem nenhuma compra em 2026 até ela, e primeira compra do ano pela loja virtual na semana. A média semanal usa a mesma regra em cada semana de abril a outubro.</li>
+      <li><b>Compradores 2026</b> = pessoas com compra pela loja virtual de 01/01 até o fim da Black. Entradas na base = primeira compra do ano feita na semana.</li>
+      <li><b>Base de R$10</b> = compraram pelo menos 1 vez numa edição de R$10 de 2026 (ed. 501 a 513) e não compraram nenhuma edição depois (ed. 514 a 547). Na Black, contam os que compraram a ed. 548 pela loja virtual. A comparação desse quadro é com a média das 3 semanas de novembro antes da Black (01 a 21/11: 329, 408 e 447 retornos).</li>
+      <li><b>Leads do Esquenta</b> = exportações do Insider das duas ações. O cruzamento com as compras é feito pelo UUID do ERP; leads sem UUID ou com UUID provisório (bf260000…) não têm como ser acompanhados. Esquenta = compras de 06/11 a 21/11; Black = ed. 548. Só loja virtual.</li>
+      <li><b>Receita</b> = títulos vendidos na loja virtual × valor do título de cada edição.</li>
     </ul>
   </details>
 
