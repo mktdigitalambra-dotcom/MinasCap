@@ -851,7 +851,7 @@ table.tq tr.tot td{background:#f1f1ec!important;border-top:2px solid rgba(0,0,0,
    ===================================================================== */
 const CONFIG = {
   titulo: 'Black Friday 2026',
-  atualizadoEm: '2026-12-01'    // Esquenta fechado em 21/11; Black Friday com mídia até 25/11 (parcial) e BI até 24/11
+  atualizadoEm: '2026-12-01'    // Esquenta fechado em 21/11; Black Friday fechada (22–28/11)
 };
 
 // Plataformas disponíveis. "imposto" é aplicado sobre o investimento quando o
@@ -1346,7 +1346,7 @@ const DATA = {
         semSaldo: { data: '2026-11-26', plataforma: 'meta', texto: 'Meta sem entrega', desc: 'O Meta quase não entregou no dia (provável falta de saldo — confirmar no Gerenciador).' },
         campanhas: [],
         midia: [
-          // FECHAMENTO · Windsor.ai (APIs de Meta, Google e TikTok), puxado em 01/12: 22–28/11 completos. Meta e TikTok = campanhas BLACK; Google = todas as campanhas da semana. UOL e Programática: relatórios até 25/11.
+          // FECHAMENTO · Windsor.ai (APIs de Meta, Google e TikTok), puxado em 01/12: 22–28/11 completos. Meta e TikTok = campanhas BLACK; Google = todas as campanhas da semana. UOL: relatório 22–28/11 (custom-report). Programática: diário 22–24/11 + total 25–28/11 (print do período 22–28/11 menos os diários).
           // conversoes = compras atribuídas pela plataforma; receita = valor das compras atribuído pela plataforma (pixel do Meta / valor de conversão do Google). Compras atribuídas após 28/11 ficam de fora.
           // 26/11: Meta quase sem entrega (R$ 72 no dia, provável falta de saldo); as compras do dia são atribuições de dias anteriores.
           { data: '2026-11-22', plataforma: 'meta', campanha: 'ALCANCE_Minas-Cap_BLACK-FRIDAY-2026', investimento: 2011.07, impressoes: 1304406, cliques: 1811, lpv: 904, leads: 69, videoViews: 4300, conversoes: 109, receita: 1360 },
@@ -1424,12 +1424,19 @@ const DATA = {
           { data: '2026-11-23', plataforma: 'uol', campanha: 'Cliques_MinasCap_BLACK-FRIDAY-26', objetivo: 'trafego', investimento: 343.54, impressoes: 92872, cliques: 35 },
           { data: '2026-11-24', plataforma: 'uol', campanha: 'Impressões_MinasCap_BLACK-FRIDAY-26', objetivo: 'alcance', investimento: 214.96, impressoes: 58106, cliques: 23 },
           { data: '2026-11-24', plataforma: 'uol', campanha: 'Cliques_MinasCap_BLACK-FRIDAY-26', objetivo: 'trafego', investimento: 310.62, impressoes: 83973, cliques: 31 },
-          { data: '2026-11-25', plataforma: 'uol', campanha: 'Impressões_MinasCap_BLACK-FRIDAY-26', objetivo: 'alcance', investimento: 125.5, impressoes: 33936, cliques: 6 },
-          { data: '2026-11-25', plataforma: 'uol', campanha: 'Cliques_MinasCap_BLACK-FRIDAY-26', objetivo: 'trafego', investimento: 122.12, impressoes: 33010, cliques: 10 },
+          { data: '2026-11-25', plataforma: 'uol', campanha: 'Impressões_MinasCap_BLACK-FRIDAY-26', objetivo: 'alcance', investimento: 190.93, impressoes: 51627, cliques: 11 },
+          { data: '2026-11-25', plataforma: 'uol', campanha: 'Cliques_MinasCap_BLACK-FRIDAY-26', objetivo: 'trafego', investimento: 271.8, impressoes: 73479, cliques: 17 },
+          { data: '2026-11-26', plataforma: 'uol', campanha: 'Impressões_MinasCap_BLACK-FRIDAY-26', objetivo: 'alcance', investimento: 19.52, impressoes: 5349, cliques: 2 },
+          { data: '2026-11-26', plataforma: 'uol', campanha: 'Cliques_MinasCap_BLACK-FRIDAY-26', objetivo: 'trafego', investimento: 19.3, impressoes: 5297, cliques: 4 },
+          { data: '2026-11-27', plataforma: 'uol', campanha: 'Impressões_MinasCap_BLACK-FRIDAY-26', objetivo: 'alcance', investimento: 22.69, impressoes: 2963, cliques: 3 },
+          { data: '2026-11-27', plataforma: 'uol', campanha: 'Cliques_MinasCap_BLACK-FRIDAY-26', objetivo: 'trafego', investimento: 23.58, impressoes: 3087, cliques: 1 },
+          { data: '2026-11-28', plataforma: 'uol', campanha: 'Impressões_MinasCap_BLACK-FRIDAY-26', objetivo: 'alcance', investimento: 87.09, impressoes: 11390, cliques: 5 },
+          { data: '2026-11-28', plataforma: 'uol', campanha: 'Cliques_MinasCap_BLACK-FRIDAY-26', objetivo: 'trafego', investimento: 87.54, impressoes: 11444, cliques: 11 },
           { data: '2026-11-22', plataforma: 'programatica', campanha: 'Black Friday (Nov26) · Black', objetivo: 'trafego', investimento: 714.52, impressoes: 83717, cliques: 135 },
           { data: '2026-11-23', plataforma: 'programatica', campanha: 'Black Friday (Nov26) · Black', objetivo: 'trafego', investimento: 709.51, impressoes: 79730, cliques: 239 },
           { data: '2026-11-24', plataforma: 'programatica', campanha: 'Black Friday (Nov26) · Black', objetivo: 'trafego', investimento: 701.54, impressoes: 76522, cliques: 234 },
-          { data: '2026-11-25', plataforma: 'programatica', campanha: 'Black Friday (Nov26) · Black', objetivo: 'trafego', investimento: 48.99, impressoes: 5349, cliques: 10 }
+          // 25–28/11 sem quebra diária no portal: total 22–28/11 (R$ 6.912,02; 739.107 impressões; 1.806 cliques) menos os diários de 22–24/11. Entra nos totais, não nos gráficos diários.
+          { data: null, periodo: '25–28/11', plataforma: 'programatica', campanha: 'Black Friday (Nov26) · Black', objetivo: 'trafego', investimento: 4786.45, impressoes: 499138, cliques: 1198 }
         ],
         // GA4: sessões de mídia paga em 22/11 na LP (propriedade 558042593) + site (260399536), por origem/mídia.
         // Site com a métrica padrão de sessões (não a personalizada "Sessões Minas Cap").
@@ -1535,7 +1542,7 @@ const CONTEUDO = {
     conclusao: {
       resultados: [
         'Esquenta (06–21/11): R$ 19.718 em cinco plataformas e 1.295 cadastros na LP pelo GA4, sendo 930 da mídia paga (R$ 21,20 por cadastro).',
-        'Black Friday (22–28/11): R$ 92,8 mil em mídia e 28.192 compras atribuídas (Meta 20.021 + Google 8.171), CPA R$ 3,29 e ROAS 3,65. Pela receita da mídia são 67.711 títulos: 138,9% da meta desejada da mídia.'
+        'Black Friday (22–28/11): R$ 98,0 mil em mídia e 28.192 compras atribuídas (Meta 20.021 + Google 8.171), CPA R$ 3,48 e ROAS 3,45. Pela receita da mídia são 67.711 títulos: 138,9% da meta desejada da mídia.'
       ],
       aprendizados: [
         'Para captar cadastro, o Meta foi o canal mais eficiente (taxa de cadastro de 7,0% das sessões); Google e TikTok geraram volume de visitas com conversão baixa.',
@@ -1643,8 +1650,8 @@ const CONTEUDO = {
       },
       black: {
         resumo: [
-          'Investimento de R$ 92,8 mil em Meta, Google, TikTok, UOL e Programática de 22 a 28/11 (UOL e Programática até 25/11), com foco em vendas.',
-          '28.192 compras atribuídas pelo Meta e pelo Google, CPA R$ 3,29. No Meta, Conversão teve 11.082 compras a R$ 2,00 e Remarketing 6.866 a R$ 1,84. O último dia (28/11) concentrou 49% das compras.',
+          'Investimento de R$ 98,0 mil em Meta, Google, TikTok, UOL e Programática de 22 a 28/11, com foco em vendas.',
+          '28.192 compras atribuídas pelo Meta e pelo Google, CPA R$ 3,48. No Meta, Conversão teve 11.082 compras a R$ 2,00 e Remarketing 6.866 a R$ 1,84. O último dia (28/11) concentrou 49% das compras.',
           'O Remarketing usa dois públicos: visitantes da LP do Esquenta e visitantes do site nos últimos 180 dias. É o elo direto entre as fases, mas a plataforma não separa qual dos dois públicos comprou.',
           'Em 26/11 o Meta quase não entregou (R$ 81 no dia, provável falta de saldo); as compras atribuídas nesse dia vêm de anúncios vistos antes.'
         ],
@@ -2798,7 +2805,7 @@ function renderDayTabs() {
     const temAlc = dates.some(d => ok(alc[d]));
     setEmpty('wSvAlc', !temAlc);
     if (temAlc) lineChart('sv_alc', dates, dates.map(d => ok(alc[d]) ? alc[d] : null), false, cor);
-    $('#platDayHint').innerHTML = 'Mídia sem venda atribuída na Black: os resultados são de mídia (impressões, cliques e alcance). UOL e Programática com relatório até 25/11.';
+    $('#platDayHint').innerHTML = 'Mídia sem venda atribuída na Black: os resultados são de mídia (impressões, cliques e alcance). Programática sem quebra diária de 25 a 28/11: esses dias entram nos totais, não no gráfico.';
     return;
   }
   if (msg || !window.Chart) return;
