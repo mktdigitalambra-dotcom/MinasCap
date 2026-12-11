@@ -156,6 +156,21 @@
   tbody tr.row-bf td:first-child{ box-shadow:inset 4px 0 0 #1a1a2e; }
   .tag-lp{ background:#1a73e8; color:#fff; }
   .obs-line{ font-size:10.5px; color:#666; margin:8px 2px 0; line-height:1.5; }
+
+  .subtabs{ display:flex; gap:8px; flex-wrap:wrap; margin:0 0 14px; }
+  .subtab{ appearance:none; border:1px solid var(--border); background:var(--card); color:var(--sub); font:inherit; font-size:11px; font-weight:700; padding:7px 16px; border-radius:20px; cursor:pointer; }
+  .subtab:hover{ color:var(--ink); }
+  .subtab.active{ background:var(--navy); border-color:var(--navy); color:#fff; }
+  .subtab .cnt{ opacity:.7; font-weight:600; margin-left:4px; }
+  .subpane{ display:none; }
+  .subpane.active{ display:flex; }
+  .creative-card.is-top{ border-color:var(--mc); box-shadow:0 0 0 1px var(--mc); }
+  .perf-badge{ display:inline-block; margin-bottom:8px; padding:3px 10px; border-radius:20px; background:var(--mc); color:#fff; font-size:10px; font-weight:700; }
+  .creative-metrics{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:10px; padding-top:10px; border-top:1px solid var(--border); }
+  .creative-metrics .m-l{ font-size:9px; text-transform:uppercase; letter-spacing:.04em; color:var(--sub); }
+  .creative-metrics .m-v{ font-size:15px; font-weight:800; color:var(--ink); margin-top:2px; }
+  .creative-metrics .m-v.best{ color:var(--mc); }
+  .creative-note{ margin-top:8px; font-size:10px; color:var(--sub); }
 </style>
 </head>
 <body>
@@ -164,14 +179,14 @@
 
   <div class="header">
     <div class="header-left">
-      <img class="header-logo" src="assets/logo-minas-cap.png" alt="Minas Cap">
+      <img class="header-logo" src="assets/minas-cap-c52b30.png" alt="Minas Cap">
       <div>
         <div class="h-title">Acompanhamento — Programática &amp; Rich Media</div>
         <div class="h-sub">Minas Cap · Fontes: Publya (Programática) + GA4 (minascap-53b4b)</div>
       </div>
     </div>
     <div class="status-list">
-      <div class="badge badge-on">🟢 Display · em andamento · veiculação desde 15/09/2026 (dados até 28/11)</div>
+      <div class="badge badge-on">🟢 Display · em andamento · veiculação desde 15/09/2026 (dados até 05/12)</div>
       <div class="badge badge-off">🟡 Vídeos · mídia fechada · veiculação 09/10 a 24/10/2026</div>
       <div class="badge badge-off">🟡 Rich Media · mídia fechada · veiculação 24/09 a 07/11/2026</div>
     </div>
@@ -186,22 +201,22 @@
   <!-- ══════════════════════ TAB: PROGRAMÁTICA ══════════════════════ -->
   <div class="tabpanel active" id="panel-prog">
 
-    <div class="section-title">OVERVIEW <span class="st-period">15/09 a 28/11/2026</span></div>
+    <div class="section-title">OVERVIEW <span class="st-period">15/09 a 05/12/2026</span></div>
     <div class="content">
       <a class="btn-report" href="https://portal.publya.com/report/campaign/minas-cap/v2/e54e952e-027e-4492-aecf-35091e3e4b12" target="_blank" rel="noopener">
         <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3H4a1 1 0 00-1 1v12a1 1 0 001 1h12a1 1 0 001-1v-5"/><path d="M12 3h5v5"/><path d="M8.5 11.5L17 3"/></svg>
         Ver relatório detalhado na Publya
       </a>
       <div class="kpi-grid g5">
-        <div class="kpi accent-prog"><div class="kpi-label">Investimento</div><div class="kpi-value">R$ 34.351</div><div class="kpi-note">Publya · Display</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">Cliques</div><div class="kpi-value">39.315</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">Impressões</div><div class="kpi-value">3.377.150</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">CPM</div><div class="kpi-value">R$ 10,17</div><div class="kpi-note">Investimento / Impressões × 1.000</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">CPC</div><div class="kpi-value">R$ 0,87</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">CTR</div><div class="kpi-value">1,16%</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">Sessões</div><div class="kpi-value">22.990</div><div class="kpi-note">GA4 · site + LP</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">Custo por Visita</div><div class="kpi-value">R$ 1,49</div><div class="kpi-note">Investimento / Sessões</div></div>
-        <div class="kpi accent-prog"><div class="kpi-label">Taxa de Engajamento</div><div class="kpi-value">17,0%</div><div class="kpi-note">GA4 · site + LP</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">Investimento</div><div class="kpi-value">R$ 36.446</div><div class="kpi-note">Publya · Display</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">Cliques</div><div class="kpi-value">42.977</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">Impressões</div><div class="kpi-value">3.537.841</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">CPM</div><div class="kpi-value">R$ 10,30</div><div class="kpi-note">Investimento / Impressões × 1.000</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">CPC</div><div class="kpi-value">R$ 0,85</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">CTR</div><div class="kpi-value">1,21%</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">Sessões</div><div class="kpi-value">24.268</div><div class="kpi-note">GA4 · site + LP</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">Custo por Visita</div><div class="kpi-value">R$ 1,50</div><div class="kpi-note">Investimento / Sessões</div></div>
+        <div class="kpi accent-prog"><div class="kpi-label">Taxa de Engajamento</div><div class="kpi-value">17,2%</div><div class="kpi-note">GA4 · site + LP</div></div>
       </div>
 
     </div>
@@ -212,14 +227,14 @@
         <div class="contrato-grid">
           <div>
             <div class="contrato-item">
-              <div class="contrato-labels"><span class="l1">Investimento</span><span class="l2">R$ 37.371 / R$ 10.000</span></div>
-              <div class="bar-track"><div class="bar-fill prog" style="width:100.0%;"><span class="bar-pct">373,7%</span></div></div>
+              <div class="contrato-labels"><span class="l1">Investimento</span><span class="l2">R$ 39.467 / R$ 10.000</span></div>
+              <div class="bar-track"><div class="bar-fill prog" style="width:100.0%;"><span class="bar-pct">394,7%</span></div></div>
             </div>
           </div>
           <div>
             <div class="contrato-item">
-              <div class="contrato-labels"><span class="l1">Impressões</span><span class="l2">3.845.757 / 1.478.197</span></div>
-              <div class="bar-track"><div class="bar-fill prog" style="width:100.0%;"><span class="bar-pct">260,2%</span></div></div>
+              <div class="contrato-labels"><span class="l1">Impressões</span><span class="l2">4.006.448 / 1.478.197</span></div>
+              <div class="bar-track"><div class="bar-fill prog" style="width:100.0%;"><span class="bar-pct">271,0%</span></div></div>
             </div>
           </div>
         </div>
@@ -254,48 +269,50 @@
 <tr><td>Edição 547</td><td>22/11/2026</td><td>15/11 a 21/11</td><td class="num">R$ 3.000,86</td><td class="num">4.432</td><td class="num">203.639</td><td class="num">R$ 14,74</td><td class="num">R$ 0,68</td><td class="num">2,18%</td><td class="num">1.855</td><td class="num">R$ 1,62</td><td class="num">22,7%</td></tr>
 <tr class="row-esq"><td><span class="tag-bf tag-esq">Esquenta Black</span></td><td>—</td><td>15/11 a 21/11</td><td class="num">R$ 2.002,04</td><td class="num">1.068</td><td class="num">253.242</td><td class="num">R$ 7,91</td><td class="num">R$ 1,87</td><td class="num">0,42%</td><td class="num">723</td><td class="num">R$ 2,77</td><td class="num">20,2%</td></tr>
 <tr class="row-bf"><td><span class="tag-bf tag-black">Black Friday</span></td><td>29/11/2026</td><td>22/11 a 28/11</td><td class="num">R$ 6.912,11</td><td class="num">1.806</td><td class="num">739.117</td><td class="num">R$ 9,35</td><td class="num">R$ 3,83</td><td class="num">0,24%</td><td class="num">3.049</td><td class="num">R$ 2,27</td><td class="num">12,6%</td></tr>
+<tr><td>Edição 549</td><td>06/12/2026</td><td>29/11 a 05/12</td><td class="num">R$ 2.095,78</td><td class="num">3.662</td><td class="num">160.691</td><td class="num">R$ 13,04</td><td class="num">R$ 0,57</td><td class="num">2,28%</td><td class="num">1.278</td><td class="num">R$ 1,64</td><td class="num">21,0%</td></tr>
           </tbody>
           <tbody>
-            <tr class="tfoot-row"><td>Total</td><td></td><td>15/09 a 28/11</td><td class="num">R$ 34.350,59</td><td class="num">39.315</td><td class="num">3.377.150</td><td class="num">R$ 10,17</td><td class="num">R$ 0,87</td><td class="num">1,16%</td><td class="num">22.990</td><td class="num">R$ 1,49</td><td class="num">17,0%</td></tr>
+            <tr class="tfoot-row"><td>Total</td><td></td><td>15/09 a 05/12</td><td class="num">R$ 36.446,37</td><td class="num">42.977</td><td class="num">3.537.841</td><td class="num">R$ 10,30</td><td class="num">R$ 0,85</td><td class="num">1,21%</td><td class="num">24.268</td><td class="num">R$ 1,50</td><td class="num">17,2%</td></tr>
           </tbody>
         </table>
-      <div class="obs-line">Linhas em destaque: <b>Esquenta Black</b> e <b>Black Friday</b> são campanhas separadas das edições (outra verba na Publya) e estão incluídas no Total. As visitas do Esquenta vêm do GA4 da <b>LP</b> (quemsomos.minascap.com); a Black Friday soma as visitas do site e da LP. As edições mostram as visitas do site.</div>
+      <div class="obs-line">Linhas em destaque: <b>Esquenta Black</b> e <b>Black Friday</b> são campanhas separadas das edições (outra verba na Publya) e estão incluídas no Total. As visitas do Esquenta vêm do GA4 da <b>LP</b> (quemsomos.minascap.com); a Black Friday soma as visitas do site e da LP. As edições mostram as visitas do site. <b>Edição 549:</b> as visitas somam o site e o resíduo de Esquenta/Black na LP.</div>
       </div>
     </div>
 
-    <div class="section-title">TRÁFEGO POR CAMPANHA <span class="st-period">15/09 a 28/11/2026</span></div>
+    <div class="section-title">TRÁFEGO POR CAMPANHA <span class="st-period">15/09 a 05/12/2026</span></div>
     <div class="content">
       <div class="table-scroll">
         <table>
           <thead><tr><th>Campanha</th><th class="num">Sessões</th><th class="num">Tx. Engajamento</th><th class="num">Pageviews</th></tr></thead>
           <tbody>
-<tr><td>institucional-a_15-09-2026</td><td class="num">4.670</td><td class="num">17,2%</td><td class="num">5.916</td></tr>
+<tr><td>institucional-a_15-09-2026</td><td class="num">5.343</td><td class="num">18,2%</td><td class="num">7.013</td></tr>
+<tr><td>institucional-b-gif_14-10-2026</td><td class="num">7.412</td><td class="num">25,6%</td><td class="num">11.773</td></tr>
+<tr><td>institucional-c_11-11-2026</td><td class="num">641</td><td class="num">9,8%</td><td class="num">829</td></tr>
 <tr><td>ed-538-premiacao</td><td class="num">1.067</td><td class="num">7,4%</td><td class="num">1.150</td></tr>
-<tr><td>ed-539-premiacao</td><td class="num">830</td><td class="num">6,6%</td><td class="num">922</td></tr>
+<tr><td>ed-539-premiacao</td><td class="num">832</td><td class="num">6,6%</td><td class="num">924</td></tr>
 <tr><td>ed-540-premiacao</td><td class="num">612</td><td class="num">12,3%</td><td class="num">947</td></tr>
 <tr><td>ed-541-premiacao</td><td class="num">639</td><td class="num">9,4%</td><td class="num">832</td></tr>
 <tr><td>ed-542-premiacao</td><td class="num">687</td><td class="num">5,5%</td><td class="num">857</td></tr>
 <tr><td>ed-543-premiacao</td><td class="num">598</td><td class="num">7,9%</td><td class="num">778</td></tr>
 <tr><td>ed-544-premiacao</td><td class="num">395</td><td class="num">9,4%</td><td class="num">503</td></tr>
-<tr><td>ed-545-premiacao</td><td class="num">401</td><td class="num">16,5%</td><td class="num">682</td></tr>
-<tr><td>ed-546-premiacao</td><td class="num">439</td><td class="num">8,7%</td><td class="num">597</td></tr>
-<tr><td>ed-547-premiacao</td><td class="num">468</td><td class="num">13,9%</td><td class="num">678</td></tr>
-<tr><td>ed-549-premiacao</td><td class="num">1</td><td class="num">100,0%</td><td class="num">2</td></tr>
-<tr><td>institucional-b-gif_14-10-2026</td><td class="num">7.240</td><td class="num">25,5%</td><td class="num">11.463</td></tr>
-<tr><td>institucional-c_11-11-2026</td><td class="num">597</td><td class="num">9,5%</td><td class="num">766</td></tr>
-<tr class="row-esq"><td>ESQUENTA-BF_banners-gif_01 <span class="tag-bf tag-lp">LP</span></td><td class="num">848</td><td class="num">21,8%</td><td class="num">960</td></tr>
-<tr class="row-esq"><td>ESQUENTA-BF_banners-estaticos_01 <span class="tag-bf tag-lp">LP</span></td><td class="num">662</td><td class="num">19,8%</td><td class="num">721</td></tr>
-<tr class="row-bf"><td>ed-548-black-friday <span class="tag-bf tag-lp">LP + Site</span></td><td class="num">2.836</td><td class="num">11,3%</td><td class="num">3.511</td></tr>
+<tr><td>ed-545-premiacao</td><td class="num">403</td><td class="num">16,9%</td><td class="num">687</td></tr>
+<tr><td>ed-546-premiacao</td><td class="num">440</td><td class="num">8,9%</td><td class="num">604</td></tr>
+<tr><td>ed-547-premiacao</td><td class="num">470</td><td class="num">14,3%</td><td class="num">688</td></tr>
+<tr><td>ed-549-premiacao</td><td class="num">317</td><td class="num">9,8%</td><td class="num">466</td></tr>
+<tr><td>ed-550-premiacao</td><td class="num">39</td><td class="num">0,0%</td><td class="num">54</td></tr>
+<tr class="row-esq"><td>ESQUENTA-BF_banners-gif_01 <span class="tag-bf tag-lp">LP</span></td><td class="num">852</td><td class="num">21,7%</td><td class="num">964</td></tr>
+<tr class="row-esq"><td>ESQUENTA-BF_banners-estaticos_01 <span class="tag-bf tag-lp">LP</span></td><td class="num">663</td><td class="num">19,8%</td><td class="num">722</td></tr>
+<tr class="row-bf"><td>ed-548-black-friday <span class="tag-bf tag-lp">LP + Site</span></td><td class="num">2.858</td><td class="num">11,5%</td><td class="num">3.545</td></tr>
           </tbody>
           <tbody>
-            <tr class="tfoot-row"><td>Total</td><td class="num">22.990</td><td class="num">17,0%</td><td class="num">31.285</td></tr>
+            <tr class="tfoot-row"><td>Total</td><td class="num">24.268</td><td class="num">17,2%</td><td class="num">33.336</td></tr>
           </tbody>
         </table>
-      <div class="obs-line">Linhas com a etiqueta <b>LP</b> vêm do GA4 da LP (quemsomos.minascap.com), de 09/11 a 28/11: o Esquenta Black (banners GIF e estáticos). A linha <b>LP + Site</b> soma a Black Friday nos dois perfis. As demais linhas vêm do GA4 do site (minascap-53b4b). A campanha <i>ed-548-black-friday</i> navegou para os dois perfis e aparece somada (<b>LP + Site</b>).</div>
+      <div class="obs-line">Linhas com a etiqueta <b>LP</b> vêm do GA4 da LP (quemsomos.minascap.com), de 09/11 a 05/12: o Esquenta Black (banners GIF e estáticos). A linha <b>LP + Site</b> soma a Black Friday nos dois perfis. As demais linhas vêm do GA4 do site (minascap-53b4b). A campanha <i>ed-548-black-friday</i> navegou para os dois perfis e aparece somada (<b>LP + Site</b>).</div>
       </div>
     </div>
 
-    <div class="section-title">QUADRO DE SITES <span class="st-period">15/09 a 10/10/2026 · 457 sites</span></div>
+    <div class="section-title">QUADRO DE SITES <span class="st-period">15/09 a 05/12/2026 · 710 sites</span></div>
     <div class="content">
       <div class="search-box"><input type="text" id="searchSitesProg" placeholder="🔎 Buscar site..."></div>
       <div class="table-scroll-y">
@@ -304,10 +321,10 @@
           <tbody id="tbodySitesProg"></tbody>
         </table>
       </div>
-      <div class="upd-tag upd-old">⚠ Sites: dados atualizados até 10/10/2026 · aguardando nova planilha</div>
+      <div class="upd-tag upd-ok">✓ Sites: dados atualizados até 05/12/2026 · edições + Esquenta/Black Friday acumulados</div>
     </div>
 
-    <div class="section-title">QUADRO DE REGIÕES <span class="st-period">15/09 a 09/11/2026 · 31 regiões</span></div>
+    <div class="section-title">QUADRO DE REGIÕES <span class="st-period">15/09 a 05/12/2026 · 46 regiões</span></div>
     <div class="content">
       <div class="search-box"><input type="text" id="searchCitiesProg" placeholder="🔎 Buscar região..."></div>
       <div class="table-scroll-y">
@@ -316,81 +333,67 @@
           <tbody id="tbodyCitiesProg"></tbody>
         </table>
       </div>
-      <div class="upd-tag upd-old">⚠ Regiões: dados atualizados até 09/11/2026 · aguardando nova planilha</div>
+      <div class="upd-tag upd-ok">✓ Regiões: dados atualizados até 05/12/2026 · edições + Esquenta/Black Friday acumulados</div>
     </div>
 
     <div class="section-title">PEÇAS DE EXEMPLO</div>
     <div class="content">
-      <div class="creative-grid" id="creativeGridProg">
-        <div class="creative-card">
-          <div class="creative-frame"><img src="assets/peca-institucional.png" alt="Peça institucional Minas Cap" loading="lazy"></div>
-          <div class="creative-caption"><span class="tag tag-prog">Institucional</span> 728x90</div>
-        </div>
-        <div class="creative-card">
-          <div class="creative-frame"><img src="assets/peca-institucional-gif.gif" alt="Peça institucional GIF Minas Cap" loading="lazy"></div>
+      <div class="subtabs" id="subtabsProg"><button class="subtab active" data-pane="inst">Institucionais<span class="cnt">3</span></button><button class="subtab" data-pane="ed">Edição<span class="cnt">12</span></button><button class="subtab" data-pane="black">Black<span class="cnt">3</span></button></div>
+<div class="creative-grid" id="creativeGridProg"><div class="subpane active creative-grid" data-pane="inst"><div class="creative-card is-top">
+          <div class="perf-badge">★ Destaque de performance · maior nº de sessões e maior engajamento</div><div class="creative-frame"><img src="assets/peca-institucional-gif-minas-cap-c1a3a2.gif" alt="Peça institucional GIF Minas Cap" loading="lazy"></div>
           <div class="creative-caption"><span class="tag tag-prog">Institucional</span> 728x90 · gif</div>
-        </div>
-        <div class="creative-card">
-          <div class="creative-frame"><img src="assets/peca-institucional-c.jpg" alt="Peça Institucional C Minas Cap" loading="lazy"></div>
+        <div class="creative-metrics"><div><div class="m-l">Sessões</div><div class="m-v best">7.412</div></div><div><div class="m-l">Tx. Engajamento</div><div class="m-v best">25,6%</div></div><div><div class="m-l">Pageviews</div><div class="m-v">11.773</div></div></div><div class="creative-note">GA4 · institucional-b-gif_14-10-2026</div></div><div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-institucional-minas-cap-7801fe.png" alt="Peça institucional Minas Cap" loading="lazy"></div>
+          <div class="creative-caption"><span class="tag tag-prog">Institucional</span> 728x90</div>
+        <div class="creative-metrics"><div><div class="m-l">Sessões</div><div class="m-v">5.343</div></div><div><div class="m-l">Tx. Engajamento</div><div class="m-v">18,2%</div></div><div><div class="m-l">Pageviews</div><div class="m-v">7.013</div></div></div><div class="creative-note">GA4 · institucional-a_15-09-2026</div></div><div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-institucional-c-minas-cap-d2583e.jpg" alt="Peça Institucional C Minas Cap" loading="lazy"></div>
           <div class="creative-caption"><span class="tag tag-prog">Institucional C</span> 728x90 · 16 anos</div>
-        </div>
-        <div class="creative-card">
-          <div class="creative-frame"><img src="assets/peca-edicao-538.png" alt="Peça Edição 538 Minas Cap" loading="lazy"></div>
+        <div class="creative-metrics"><div><div class="m-l">Sessões</div><div class="m-v">641</div></div><div><div class="m-l">Tx. Engajamento</div><div class="m-v">9,8%</div></div><div><div class="m-l">Pageviews</div><div class="m-v">829</div></div></div><div class="creative-note">GA4 · institucional-c_11-11-2026</div></div></div><div class="subpane creative-grid" data-pane="ed"><div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-edicao-538-minas-cap-fc9e08.png" alt="Peça Edição 538 Minas Cap" loading="lazy"></div>
           <div class="creative-caption"><span class="tag tag-prog">Edição 538</span> 728x90</div>
-        </div>
-        <div class="creative-card">
-          <div class="creative-frame"><img src="assets/peca-edicao-539.png" alt="Peça Edição 539 Minas Cap" loading="lazy"></div>
+        </div><div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-edicao-539-minas-cap-6ae385.png" alt="Peça Edição 539 Minas Cap" loading="lazy"></div>
           <div class="creative-caption"><span class="tag tag-prog">Edição 539</span> 728x90</div>
-        </div>
-        <div class="creative-card">
-          <div class="creative-frame"><img src="assets/peca-edicao-540.png" alt="Peça Edição 540 Minas Cap" loading="lazy"></div>
+        </div><div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-edicao-540-minas-cap-35de03.png" alt="Peça Edição 540 Minas Cap" loading="lazy"></div>
           <div class="creative-caption"><span class="tag tag-prog">Edição 540</span> 728x90</div>
-        </div>
-        <div class="creative-card">
-          <div class="creative-frame"><img src="assets/peca-edicao-541.png" alt="Peça Edição 541 Minas Cap" loading="lazy"></div>
+        </div><div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-edicao-541-minas-cap-ccc63f.png" alt="Peça Edição 541 Minas Cap" loading="lazy"></div>
           <div class="creative-caption"><span class="tag tag-prog">Edição 541</span> 728x90</div>
-        </div>
-        <div class="creative-card">
-          <div class="creative-frame"><img src="assets/peca-edicao-542.png" alt="Peça Edição 542 Minas Cap" loading="lazy"></div>
+        </div><div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-edicao-542-minas-cap-509de4.png" alt="Peça Edição 542 Minas Cap" loading="lazy"></div>
           <div class="creative-caption"><span class="tag tag-prog">Edição 542</span> 728x90</div>
-        </div>
-        <div class="creative-card">
-          <div class="creative-frame"><img src="assets/peca-edicao-543.png" alt="Peça Edição 543 Minas Cap" loading="lazy"></div>
+        </div><div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-edicao-543-minas-cap-7884e2.png" alt="Peça Edição 543 Minas Cap" loading="lazy"></div>
           <div class="creative-caption"><span class="tag tag-prog">Edição 543</span> 728x90</div>
-        </div>
-        <div class="creative-card">
-          <div class="creative-frame"><img src="assets/peca-edicao-544.jpg" alt="Peça Edição 544 Minas Cap" loading="lazy"></div>
+        </div><div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-edicao-544-minas-cap-0fe1c3.jpg" alt="Peça Edição 544 Minas Cap" loading="lazy"></div>
           <div class="creative-caption"><span class="tag tag-prog">Edição 544</span> 728x90</div>
-        </div>
-        <div class="creative-card">
-          <div class="creative-frame"><img src="assets/peca-edicao-545.jpg" alt="Peça Edição 545 Minas Cap" loading="lazy"></div>
+        </div><div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-edicao-545-minas-cap-e9f5f7.jpg" alt="Peça Edição 545 Minas Cap" loading="lazy"></div>
           <div class="creative-caption"><span class="tag tag-prog">Edição 545</span> 728x90</div>
-        </div>
-        <div class="creative-card">
-          <div class="creative-frame"><img src="assets/peca-edicao-546.jpg" alt="Peça Edição 546 Minas Cap" loading="lazy"></div>
+        </div><div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-edicao-546-minas-cap-719234.jpg" alt="Peça Edição 546 Minas Cap" loading="lazy"></div>
           <div class="creative-caption"><span class="tag tag-prog">Edição 546</span> 728x90</div>
-        </div>
-        <div class="creative-card">
-          <div class="creative-frame"><img src="assets/peca-edicao-547.png" alt="Peça Edição 547 Minas Cap" loading="lazy"></div>
+        </div><div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-edicao-547-minas-cap-8cf3d5.png" alt="Peça Edição 547 Minas Cap" loading="lazy"></div>
           <div class="creative-caption"><span class="tag tag-prog">Edição 547</span> 728x90</div>
-        </div>
-        <div class="creative-card">
-          <div class="creative-frame"><img src="assets/peca-esquenta-black.jpg" alt="Peça Esquenta Black Minas Cap" loading="lazy"></div>
-          <div class="creative-caption"><span class="tag tag-prog">Esquenta Black</span> 728x90</div>
-        </div>
-        <div class="creative-card">
-          <div class="creative-frame"><img src="assets/peca-black-friday-premiacao.png" alt="Peça Black Friday Premiação Minas Cap" loading="lazy"></div>
-          <div class="creative-caption"><span class="tag tag-prog">Black Friday · Premiação</span> 728x90</div>
-        </div>
-        <div class="creative-card">
-          <div class="creative-frame"><img src="assets/peca-black-friday-oferta.gif" alt="Peça Black Friday Oferta animada Minas Cap" loading="lazy"></div>
-          <div class="creative-caption"><span class="tag tag-prog">Black Friday · Oferta</span> 728x90 · animado</div>
-        </div>
-        <div class="creative-card">
-          <div class="creative-frame"><img src="assets/peca-edicao-549.png" alt="Peça Edição 549 Minas Cap" loading="lazy"></div>
+        </div><div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-edicao-549-minas-cap-285e49.png" alt="Peça Edição 549 Minas Cap" loading="lazy"></div>
           <div class="creative-caption"><span class="tag tag-prog">Edição 549</span> 728x90</div>
-        </div>
-      </div>
+        </div><div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-edicao-550-minas-cap-b97aa7.png" alt="Peça Edição 550 Minas Cap" loading="lazy"></div>
+          <div class="creative-caption"><span class="tag tag-prog">Edição 550</span> 728x90</div>
+        </div></div><div class="subpane creative-grid" data-pane="black"><div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-esquenta-black-minas-cap-07c937.jpg" alt="Peça Esquenta Black Minas Cap" loading="lazy"></div>
+          <div class="creative-caption"><span class="tag tag-prog">Esquenta Black</span> 728x90</div>
+        </div><div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-black-friday-premiacao-minas-cap-0ced92.png" alt="Peça Black Friday Premiação Minas Cap" loading="lazy"></div>
+          <div class="creative-caption"><span class="tag tag-prog">Black Friday · Premiação</span> 728x90</div>
+        </div><div class="creative-card">
+          <div class="creative-frame"><img src="assets/peca-black-friday-oferta-animada-minas-cap-235e00.gif" alt="Peça Black Friday Oferta animada Minas Cap" loading="lazy"></div>
+          <div class="creative-caption"><span class="tag tag-prog">Black Friday · Oferta</span> 728x90 · animado</div>
+        </div></div></div>
     </div>
 
   </div>
@@ -466,15 +469,15 @@
     <div class="content">
       <div class="creative-grid">
         <div class="creative-card">
-          <div class="creative-frame" style="max-width:320px;"><img src="assets/vtb-edicao-541.jpg" alt="VTB Edição 541 Minas Cap" loading="lazy" style="max-width:320px;"></div>
+          <div class="creative-frame" style="max-width:320px;"><img src="assets/vtb-edicao-541-minas-cap-604225.jpg" alt="VTB Edição 541 Minas Cap" loading="lazy" style="max-width:320px;"></div>
           <div class="creative-caption"><span class="tag tag-prog">VTB · Edição 541</span> vídeo</div>
         </div>
         <div class="creative-card">
-          <div class="creative-frame" style="max-width:320px;"><img src="assets/vid-edicao-542-gira-minas.jpg" alt="Vídeo Gira Minas Minas Cap" loading="lazy" style="max-width:320px;"></div>
+          <div class="creative-frame" style="max-width:320px;"><img src="assets/video-gira-minas-minas-cap-7e1635.jpg" alt="Vídeo Gira Minas Minas Cap" loading="lazy" style="max-width:320px;"></div>
           <div class="creative-caption"><span class="tag tag-prog">Vídeo · Edição 542</span> Gira Minas · 30x R$ 3 mil</div>
         </div>
         <div class="creative-card">
-          <div class="creative-frame" style="max-width:320px;"><img src="assets/vid-edicao-543-maverick.jpg" alt="Vídeo Ford Maverick Minas Cap" loading="lazy" style="max-width:320px;"></div>
+          <div class="creative-frame" style="max-width:320px;"><img src="assets/video-ford-maverick-minas-cap-e868d8.jpg" alt="Vídeo Ford Maverick Minas Cap" loading="lazy" style="max-width:320px;"></div>
           <div class="creative-caption"><span class="tag tag-prog">Vídeo · Edição 543</span> Ford Maverick · R$ 220 mil</div>
         </div>
       </div>
@@ -602,18 +605,18 @@
       <div class="creative-grid">
         <div class="creative-card">
           <a href="https://demo.somplo.com/demo/511146121" target="_blank" rel="noopener">
-            <div class="creative-frame" style="max-width:220px;"><img src="assets/rich-cofre.png" alt="Peça Rich Media Cofre Minas Cap" loading="lazy" style="max-width:220px;"></div>
+            <div class="creative-frame" style="max-width:220px;"><img src="assets/peca-rich-media-cofre-minas-cap-f643f7.png" alt="Peça Rich Media Cofre Minas Cap" loading="lazy" style="max-width:220px;"></div>
           </a>
           <div class="creative-caption"><span class="tag tag-rich">Cofre</span> <a href="https://demo.somplo.com/demo/511146121" target="_blank" rel="noopener">ver demo ↗</a></div>
         </div>
         <div class="creative-card">
           <a href="https://demo.somplo.com/demo/298074783" target="_blank" rel="noopener">
-            <div class="creative-frame" style="max-width:220px;"><img src="assets/rich-arvore.png" alt="Peça Rich Media Árvore Minas Cap" loading="lazy" style="max-width:220px;"></div>
+            <div class="creative-frame" style="max-width:220px;"><img src="assets/peca-rich-media-rvore-minas-cap-4cb959.png" alt="Peça Rich Media Árvore Minas Cap" loading="lazy" style="max-width:220px;"></div>
           </a>
           <div class="creative-caption"><span class="tag tag-rich">Árvore</span> <a href="https://demo.somplo.com/demo/298074783" target="_blank" rel="noopener">ver demo ↗</a></div>
         </div>
         <div class="creative-card">
-          <div class="creative-frame" style="max-width:220px;"><img src="assets/rich-roleta.gif" alt="Peça Rich Media Roleta Minas Cap" loading="lazy" style="max-width:220px;"></div>
+          <div class="creative-frame" style="max-width:220px;"><img src="assets/peca-rich-media-roleta-minas-cap-886719.gif" alt="Peça Rich Media Roleta Minas Cap" loading="lazy" style="max-width:220px;"></div>
           <div class="creative-caption"><span class="tag tag-rich">Roleta</span> <span style="font-size:10px;opacity:.7;">rich-media-2a_16-10-2026</span></div>
         </div>
       </div>
@@ -744,6 +747,14 @@ function weeklyChart(canvasId, panelId, barColor){
 weeklyChart('chartProgCombo','panel-prog','#e30613');
 weeklyChart('chartVidCombo','panel-vid','#e30613');
 weeklyChart('chartRichCombo','panel-rich','#8e44ad');
+
+(function(){
+  const bar=document.getElementById('subtabsProg'); if(!bar) return;
+  bar.querySelectorAll('.subtab').forEach(b=>b.addEventListener('click',()=>{
+    bar.querySelectorAll('.subtab').forEach(x=>x.classList.toggle('active',x===b));
+    document.querySelectorAll('#creativeGridProg .subpane').forEach(p=>p.classList.toggle('active',p.dataset.pane===b.dataset.pane));
+  }));
+})();
 </script>
 </body>
 </html>
